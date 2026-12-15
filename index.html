@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grainline Flooring &mdash; flooring supplied and installed in Greenville &amp; Spartanburg, SC</title>
+<meta name="description" content="Flooring supplied and installed across Upstate South Carolina — Greenville, Spartanburg, Greer, Simpsonville, Inman and about 50 miles around. Waterproof vinyl plank, stone-look vinyl tile, laminate and hybrid floors. Free in-home measure: we work out the square footage, you get one price for the floor and the work.">
+<meta name="claude:search" content="A demo site for a flooring contractor in Upstate South Carolina who supplies and installs luxury vinyl plank, stone-look vinyl tile, laminate and hybrid resilient flooring from brands like COREtec, Shaw, Parkay, Home Decorators Collection, Beauflor and Dream Home. There is deliberately no cart and no checkout: visitors filter and sort the catalog, open a floor for full specs and pictures, save the ones they like to a short list, and then text, call or send a form to arrange a free in-home measure visit, after which the contractor quotes the flooring and the labour together. It also lists the jobs taken on and the towns served around Greenville and Spartanburg. Warm cream and espresso with one copper accent, in an editorial serif-and-letterspaced-sans style.">
+
+<!-- Structured data, so search engines can read the service area rather than infer it.
+     name, telephone, address and url are deliberately absent: they are still placeholders, and
+     publishing a fake phone number or address here would do real harm to local search ranking.
+     Fill them in at the same time as the ones in the page, then add openingHours and priceRange. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "additionalType": "https://en.wikipedia.org/wiki/Floor_covering",
+  "description": "Flooring supplied and installed across Upstate South Carolina: waterproof vinyl plank, stone-look vinyl tile, laminate and hybrid floors, with a free in-home measure and one quote covering the flooring and the labour.",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Flooring installation"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Flooring supply and delivery"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Subfloor preparation and levelling"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Old floor removal and disposal"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Stair and landing flooring"}}
+  ],
+  "areaServed": [
+    {"@type": "City", "name": "Greenville", "addressRegion": "SC"},
+    {"@type": "City", "name": "Spartanburg", "addressRegion": "SC"},
+    {"@type": "City", "name": "Greer", "addressRegion": "SC"},
+    {"@type": "City", "name": "Simpsonville", "addressRegion": "SC"},
+    {"@type": "City", "name": "Inman", "addressRegion": "SC"},
+    {"@type": "City", "name": "Taylors", "addressRegion": "SC"},
+    {"@type": "City", "name": "Mauldin", "addressRegion": "SC"},
+    {"@type": "City", "name": "Easley", "addressRegion": "SC"},
+    {"@type": "City", "name": "Anderson", "addressRegion": "SC"},
+    {"@type": "City", "name": "Travelers Rest", "addressRegion": "SC"},
+    {"@type": "City", "name": "Boiling Springs", "addressRegion": "SC"},
+    {"@type": "City", "name": "Duncan", "addressRegion": "SC"},
+    {"@type": "City", "name": "Lyman", "addressRegion": "SC"},
+    {"@type": "City", "name": "Fountain Inn", "addressRegion": "SC"},
+    {"@type": "City", "name": "Woodruff", "addressRegion": "SC"},
+    {"@type": "City", "name": "Powdersville", "addressRegion": "SC"},
+    {"@type": "City", "name": "Landrum", "addressRegion": "SC"},
+    {"@type": "City", "name": "Gaffney", "addressRegion": "SC"},
+    {"@type": "City", "name": "Clemson", "addressRegion": "SC"},
+    {"@type": "City", "name": "Hendersonville", "addressRegion": "NC"}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..600;1,300..500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a quiet, confident showroom: plain words, clear prices, nothing shouted
+   IDEA   espresso, bone and brass. Hairlines instead of boxes, paper grain instead of drop shadows,
+          big low-contrast serif display against small letterspaced sans - a trade showroom, not a dashboard
+   TYPE   Cormorant Garamond (display) + Jost (everything else, tracked out when small)
+   LAYOUT 1320px column, editorial asymmetry, numbered sections, generous air
+   RULE   radius stays <= 4px and shadows are almost never used; depth comes from tone and rules */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f0e6,#15110d);
+  --paper:light-dark(#fffdf8,#1b1713);
+  --card:var(--paper);
+  --ink:light-dark(#201810,#f3ece1);
+  --mute:light-dark(#6f6354,#a89c8d);
+  --faint:light-dark(#978a77,#7e7468);
+  --line:light-dark(#e1d6c3,#2d2822);
+  --hair:light-dark(#ece3d4,#262119);
+  --field:light-dark(#efe7d8,#1f1b15);
+  --dark:light-dark(#201710,#0e0b08);
+  /* copper. --acc is deep enough to pass AA as small text on the cream ground (4.5:1) and to carry
+     white on a solid fill; --acc-lt is the dark-mode fill, --acc-hi the pressed/hover state. */
+  --acc:light-dark(#9a5f2d,#d2a269);--acc-hi:#7f4c22;--acc-lt:#d2a269;--acc-ink:#fffdf8;
+  --wood:#b98a5a;
+  --r:3px;
+  --sh1:none;--sh2:0 24px 60px -30px rgba(32,24,16,.5);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:400 16px/1.7 Jost,"Avenir Next",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+
+/* paper grain: the one thing that stops flat colour looking like a screenshot */
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.26;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+@media(prefers-color-scheme:dark){.grain{mix-blend-mode:screen;opacity:.13}}
+
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px)}
+h3{font-size:24px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+em{font-style:italic}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.band{padding-block:clamp(64px,9vw,132px)}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* small letterspaced label, with a hairline tick before it */
+.eyebrow{display:flex;align-items:center;gap:14px;font:500 11px Jost,sans-serif;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--acc);margin-bottom:22px}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;flex:none;opacity:.6}
+.lede{color:var(--mute);font-size:17px;font-weight:300;max-width:54ch;line-height:1.75}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.muted{color:var(--mute)}
+.demo{font-size:12.5px;color:var(--faint);font-weight:300}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:22px 60px;flex-wrap:wrap}
+.head h2{max-width:18ch}
+.num{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:15px;color:var(--faint);
+  letter-spacing:0;margin-right:2px}
+
+/* ---------- buttons: uppercase, tracked, square-ish ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;
+  border-radius:var(--r);border:1px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap;
+  font:500 11.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;
+  transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),opacity .25s}
+.btn.pri{background:var(--dark);color:#faf7f2}
+.btn.pri:hover{background:var(--acc)}
+.btn.pri:disabled{background:var(--line);color:var(--faint);cursor:not-allowed}
+.btn.ghost{border-color:var(--line);background:transparent;color:inherit}
+.btn.ghost:hover{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:10.5px;letter-spacing:.15em}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--acc);cursor:pointer;text-align:left;
+  text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+/* a text link that grows a brass rule */
+.more{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:500 11.5px Jost,sans-serif;
+  letter-spacing:.17em;text-transform:uppercase;padding-bottom:6px;position:relative}
+.more::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line)}
+.more::before{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--acc);z-index:1;
+  transition:width .45s var(--ease)}
+.more:hover::before{width:100%}
+
+/* ---------- fields ---------- */
+input,select,textarea{font:300 15px Jost,sans-serif;color:var(--ink);background:var(--paper);
+  border:1px solid var(--line);border-radius:var(--r);padding:0 14px;min-height:52px;width:100%}
+textarea{padding:13px 14px;min-height:112px;resize:vertical;line-height:1.6}
+input::placeholder,textarea::placeholder{color:var(--faint)}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);outline:none}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+  background-position:calc(100% - 19px) 51%,calc(100% - 13px) 51%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:38px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- scroll reveal ---------- */
+@media(prefers-reduced-motion:no-preference){
+  [data-rv]{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  [data-rv].rv{opacity:1;transform:none}
+  [data-rv][data-d="1"]{transition-delay:.09s}[data-rv][data-d="2"]{transition-delay:.18s}
+  [data-rv][data-d="3"]{transition-delay:.27s}[data-rv][data-d="4"]{transition-delay:.36s}
+}
+
+/* ---------- header ---------- */
+.announce{background:var(--dark);color:#cdbfa8;font:300 12px Jost,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;text-align:center;padding:11px 16px}
+.announce a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px}
+.announce a:hover{border-color:var(--acc-lt);color:var(--acc-lt)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid transparent;transition:border-color .4s,background .4s}
+.top.sm{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:30px;height:88px;transition:height .4s var(--ease)}
+.top.sm .wrap{height:66px}
+.logo{display:flex;align-items:center;gap:13px;flex:none;white-space:nowrap;text-decoration:none;
+  font:400 25px "Cormorant Garamond",Georgia,serif;letter-spacing:.01em}
+.logo svg{flex:none;transition:transform .5s var(--ease)}
+.logo:hover svg{transform:rotate(-6deg)}
+.nav{display:flex;gap:25px;margin-left:16px;flex:none}
+.nav a{text-decoration:none;font:400 11.5px Jost,sans-serif;letter-spacing:.15em;text-transform:uppercase;
+  padding:8px 0;position:relative;color:var(--mute);transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:0;background:var(--acc);transition:width .4s var(--ease)}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{width:100%}
+.tools{margin-left:auto;flex:none;display:flex;gap:14px;align-items:center}
+.phone{font:400 12px Jost,sans-serif;letter-spacing:.12em;white-space:nowrap;text-decoration:none;color:var(--mute)}
+.phone:hover{color:var(--acc)}
+.menubtn{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:var(--r);
+  width:46px;height:46px;cursor:pointer;align-items:center;justify-content:center}
+/* Texting is how this business takes enquiries, and a phone is where texting happens, so the
+   Text us button stays in the header at every width - it only gets smaller. Do not fold it
+   into the hamburger: it was hidden below 1140px when the cart button lived here, and on a
+   phone that left no way to contact anyone without opening the menu first. */
+@media(max-width:520px){.top .wrap{gap:9px;height:72px}.logo{font-size:17px;gap:8px}.logo svg{width:24px;height:24px}
+  .tools{gap:8px}.tools .book{padding:0 12px;font-size:9.5px;letter-spacing:.1em}.menubtn{width:42px;height:42px}}
+@media(max-width:1480px){.phone{display:none}}
+@media(max-width:1160px){
+  .phone{display:none}
+  .menubtn{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;margin:0;flex-direction:column;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,20px) 20px}
+  .top.open .nav{display:flex}
+  .nav a{padding:16px 0;font-size:13px;border-bottom:1px solid var(--hair)}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;color:#fff;background:#6f543a url(img/hero.jpg) center/cover no-repeat fixed;
+  display:flex;align-items:flex-end;min-height:min(92svh,860px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(14,10,7,.9) 0%,rgba(14,10,7,.66) 46%,rgba(14,10,7,.12) 92%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;
+  background:linear-gradient(0deg,rgba(14,10,7,.75),transparent)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(52px,8vw,96px)}
+.hero .eyebrow{color:var(--acc-lt)}
+.hero h1{font-size:clamp(46px,8.2vw,112px);font-weight:300;line-height:.98;max-width:15ch;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--acc-lt)}
+.hero p.sub{font-size:clamp(15px,1.35vw,17.5px);font-weight:300;max-width:50ch;margin:26px 0 36px;color:#e4dbd0;line-height:1.75}
+.hero .row{display:flex;flex-wrap:wrap;gap:14px}
+.hero .btn.pri{background:#faf7f2;color:var(--dark)}
+.hero .btn.pri:hover{background:var(--acc);color:#fff}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .btn.ghost:hover{background:#fff;color:var(--dark);border-color:#fff}
+.hero .from{margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.17);
+  font:300 13px Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9bdaf}
+.hero .from b{color:#fff;font-weight:400}
+.hero .promises{margin-top:9px;padding-top:0;border-top:0;color:#a89c8e;font-size:12px}
+/* vertical hairline + label down the right edge */
+.hero .edge{position:absolute;right:max(5vw,20px);top:0;bottom:0;display:flex;flex-direction:column;
+  align-items:center;gap:20px;z-index:1;pointer-events:none}
+.hero .edge span{writing-mode:vertical-rl;font:300 10.5px Jost,sans-serif;letter-spacing:.34em;
+  text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:auto}
+.hero .edge i{display:block;width:1px;flex:0 0 clamp(60px,12vh,130px);background:linear-gradient(0deg,rgba(255,255,255,.5),transparent)}
+@media(max-width:860px){.hero .edge{display:none}}
+@media(max-width:900px){.hero{background-attachment:scroll}}
+@media(max-width:600px){
+  .hero{min-height:min(88svh,720px)}
+  .hero::before{background:linear-gradient(0deg,rgba(14,10,7,.92) 12%,rgba(14,10,7,.5) 100%)}
+  .hero .btn{flex:1 1 100%}
+}
+
+/* ---------- brand marquee ---------- */
+.marq{background:var(--dark);color:#8d8073;overflow:hidden;padding:16px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.marq ul{display:flex;gap:0;margin:0;padding:0;list-style:none;width:max-content;animation:slide 44s linear infinite}
+.marq li{font:300 12px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:0 34px;white-space:nowrap;
+  display:flex;align-items:center;gap:34px}
+.marq li::after{content:"";width:3px;height:3px;border-radius:50%;background:var(--acc)}
+.marq:hover ul{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- how it works: numbered rows, not cards ---------- */
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:56px 0 0;
+  counter-reset:s;list-style:none;padding:0;border-top:1px solid var(--line)}
+.how li{position:relative;padding:34px 30px 30px 0;border-right:1px solid var(--hair)}
+.how li:last-child{border-right:0}
+.how li:not(:first-child){padding-left:30px}
+.how .n{display:block;width:auto;height:auto;border-radius:0;background:none;color:var(--acc);
+  font:400 italic 40px/1 "Cormorant Garamond",Georgia,serif;margin-bottom:22px;opacity:.85}
+.how h3{font-size:25px;margin-bottom:10px}
+.how p{color:var(--mute);font-size:14.5px;font-weight:300;line-height:1.7}
+.how-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:48px}
+@media(max-width:1000px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .how li:nth-child(2n){border-right:0}.how li:nth-child(odd){padding-left:0}
+  .how li:nth-child(2n+1){padding-left:0}.how li:nth-child(2n){padding-left:30px}
+  .how li:nth-child(-n+2){border-bottom:1px solid var(--hair)}}
+@media(max-width:600px){.how{grid-template-columns:minmax(0,1fr)}
+  .how li{border-right:0;padding:26px 0!important;border-bottom:1px solid var(--hair)}
+  .how li:last-child{border-bottom:0}.how-cta .btn{flex:1 1 100%}}
+
+/* ---------- types ---------- */
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:52px}
+.type{position:relative;color:inherit;text-decoration:none;display:block;background:none;box-shadow:none;
+  border-radius:0;overflow:visible;aspect-ratio:auto}
+.type .ph{display:block;position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--field);border-radius:var(--r)}
+.type img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease);filter:saturate(.96)}
+.type:hover img{transform:scale(1.06)}
+.type div.cap{position:static;inset:auto;padding:18px 0 0;background:none;border-top:1px solid var(--line);margin-top:18px;
+  display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.type h3{font-size:23px}
+.type p{margin:5px 0 0;font-size:13px;font-weight:300;color:var(--mute);line-height:1.55}
+.type .ar{font:400 16px Jost,sans-serif;color:var(--acc);transition:transform .4s var(--ease);flex:none}
+.type:hover .ar{transform:translateX(6px)}
+@media(max-width:980px){.types{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media(max-width:560px){.types{grid-template-columns:minmax(0,1fr)}.type .ph{aspect-ratio:4/3}}
+
+/* ---------- catalog ---------- */
+#shop{background:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:40px 0 44px;
+  padding-bottom:22px;border-bottom:1px solid var(--line)}
+.chip{min-height:42px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:transparent;
+  color:var(--mute);cursor:pointer;font:400 11px Jost,sans-serif;letter-spacing:.15em;text-transform:uppercase;
+  transition:background .3s,color .3s,border-color .3s}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:#faf7f2}
+.filters select{min-height:42px;border-radius:999px;width:auto;padding:0 36px 0 18px;background-color:transparent;
+  font:400 11px Jost,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--mute)}
+.filters label.tog{display:flex;align-items:center;gap:9px;white-space:nowrap;cursor:pointer;min-height:42px;
+  font:400 11px Jost,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--mute)}
+.filters label.tog input{width:17px;height:17px;min-height:0;accent-color:var(--acc);padding:0;flex:none}
+#sort{margin-left:auto}
+.filters .count{font:300 12px Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+@media(max-width:680px){#sort{margin-left:0}.filters{gap:8px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:56px 30px}
+.card{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible;display:flex;flex-direction:column;
+  position:relative;transition:none}   /* positioned so the .fav heart can sit on the photo */
+.card:hover{box-shadow:none;transform:none}
+.card .pic{position:relative;aspect-ratio:3/4;cursor:pointer;background:var(--field);overflow:hidden;border-radius:var(--r)}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:opacity .7s var(--ease),transform 1.1s var(--ease)}
+.card .pic img.alt{opacity:0}
+.card:hover .pic img.alt{opacity:1}
+.card:hover .pic img{transform:scale(1.05)}
+.tag{position:absolute;left:0;top:14px;z-index:1;background:var(--paper);color:var(--ink);
+  font:500 9.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;padding:7px 13px;border-radius:0 2px 2px 0;box-shadow:none}
+.card .body{padding:18px 0 0;display:flex;flex-direction:column;gap:0;flex:1;border-top:1px solid var(--line);margin-top:18px}
+.brand{display:block;font:400 10.5px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-bottom:9px}
+.card h3{font-size:27px;margin-bottom:11px}
+.specs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.specs span{font:300 11px Jost,sans-serif;letter-spacing:.07em;color:var(--mute);background:none;
+  border:1px solid var(--hair);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.price{font:400 32px "Cormorant Garamond",Georgia,serif;letter-spacing:0;margin-top:auto;padding-top:4px;
+  font-variant-numeric:tabular-nums;line-height:1.1}
+.price .unit{font:300 11px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.price small{display:block;font:300 12.5px Jost,sans-serif;color:var(--mute);margin-top:6px;letter-spacing:.02em}
+.card .btn{width:100%;margin-top:20px}
+.card .btn.pri{background:transparent;color:var(--ink);border-color:var(--line)}
+.card .btn.pri:hover{background:var(--dark);color:#faf7f2;border-color:var(--dark)}
+/* a quiet "view" that surfaces on the photograph */
+.card .pic::after{content:"View";position:absolute;left:50%;bottom:18px;transform:translate(-50%,10px);
+  font:500 10px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);
+  background:var(--paper);padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;
+  transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.card .pic:hover::after,.card .pic:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+.empty{padding:70px 0;text-align:center;color:var(--mute);font-weight:300;grid-column:1/-1}
+.notsure{display:flex;gap:24px 36px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  margin-top:72px;padding:40px 0 0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+.notsure h3{font-size:30px;margin-bottom:6px}
+.notsure .ic{width:30px;height:30px;color:var(--acc)}
+.notsure>div{display:flex;gap:20px;align-items:flex-start;flex:1 1 420px}
+.notsure p{font-weight:300}
+
+/* ---------- delivery vs install ---------- */
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(34px,6vw,96px);align-items:center}
+.two>img{box-shadow:none;border-radius:var(--r);aspect-ratio:3/4;max-height:720px;width:100%;object-fit:cover;object-position:center 70%}
+.ways{display:grid;gap:0;margin:40px 0 0;border-top:1px solid var(--line)}
+.way{border:0;border-bottom:1px solid var(--hair);background:none;border-radius:0;box-shadow:none;
+  padding:30px 0;display:grid;grid-template-columns:40px minmax(0,1fr);gap:22px}
+.way .oi{width:40px;height:40px;border-radius:0;background:none;display:grid;place-items:start;color:var(--acc)}
+.way .oi .ic{width:26px;height:26px}
+.way h3{font-size:25px;margin-bottom:7px}
+.way>div>p.muted{font-weight:300;font-size:14.5px}
+.way ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font-size:14.5px;font-weight:300}
+.way li{display:flex;gap:11px;align-items:start}
+.way li .ic{width:16px;height:16px;margin-top:5px;color:var(--acc)}
+.way .rate{display:inline-block;margin-top:16px;font:500 10.5px Jost,sans-serif;letter-spacing:.15em;
+  text-transform:uppercase;background:none;color:var(--ink);border:1px solid var(--line);padding:7px 13px;border-radius:999px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.two>img{aspect-ratio:16/10;max-height:none;order:-1}}
+
+/* ---------- get a quote (the dark band; was the measure-visit section) ---------- */
+#request{background:var(--dark);color:#ebe4da;position:relative}
+#request .eyebrow{color:var(--acc-lt)}
+#request .lede{color:#aaa095}
+#request h2{color:#fffdfa}
+#request .demo{color:#9c9288}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(34px,6vw,90px);align-items:start}
+.mv h2{margin-bottom:20px}
+.msteps{list-style:none;padding:0;margin:44px 0 0;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.msteps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;padding:24px 0;
+  border-bottom:1px solid rgba(255,255,255,.1)}
+.msteps i{font:400 italic 26px/1 "Cormorant Garamond",Georgia,serif;font-style:italic;width:auto;height:auto;
+  border-radius:0;border:0;color:var(--acc-lt);display:block;padding-top:3px}
+.msteps b{display:block;color:#fffdfa;margin-bottom:4px;font:500 11.5px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.msteps span{color:#a69c91;font-size:14.5px;font-weight:300;line-height:1.7}
+.incl{margin:36px 0 0;padding:26px 0 0;border-radius:0;background:none;border:0;border-top:1px solid rgba(255,255,255,.14)}
+.incl b{display:block;color:#fffdfa;margin-bottom:14px;font:500 11px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.incl ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:14.5px;font-weight:300;color:#bdb3a7}
+.incl li{display:flex;gap:12px}
+.incl .ic{width:17px;height:17px;color:var(--acc-lt);margin-top:4px}
+/* the same checklist on a light card (contact section). The dark-band rules above assume white
+   text on espresso, so every colour has to be put back. */
+.incl.light{margin:22px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.incl.light ul{color:var(--mute);gap:14px}
+.incl.light li b{display:inline;margin:0;color:var(--ink);font:500 13.5px Jost,sans-serif;letter-spacing:.01em;text-transform:none}
+.incl.light .ic{color:var(--acc)}
+.formcard{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:clamp(24px,3.2vw,42px);box-shadow:var(--sh2)}
+.formcard h3{font-size:30px;margin-bottom:6px}
+.formcard>p.muted{font-weight:300;font-size:14px}
+@media(max-width:920px){.mv{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- forms ---------- */
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:26px}
+.form label,.form fieldset{display:grid;gap:8px;margin:0;
+  font:500 10.5px Jost,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+.form fieldset{border:0;padding:0;min-width:0}
+.form legend{padding:0;margin-bottom:10px;font:500 10.5px Jost,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+.form .full{grid-column:1/-1}
+.form .req{color:var(--acc)}
+.form label .muted{text-transform:none;letter-spacing:0}
+.radios{display:grid;gap:9px}
+.radios label{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:var(--r);
+  padding:14px 15px;cursor:pointer;background:var(--paper);
+  font:300 14px Jost,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.radios label:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--paper))}
+.radios input{width:17px;height:17px;min-height:0;padding:0;accent-color:var(--acc);flex:none}
+/* .opt lives in the product window too, where nothing is uppercase. Inside .form the fieldset's
+   tracked-uppercase label style would otherwise leak into it, so undo it here. */
+.form .opt b{text-transform:none}
+.form .opt small{letter-spacing:0;text-transform:none}
+/* the "I don't know my square footage" tick, which is checked by default */
+.form label.tog{display:flex;align-items:center;gap:11px;cursor:pointer;border:1px solid var(--line);
+  border-radius:var(--r);padding:14px 15px;background:var(--paper);
+  font:300 14px Jost,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.form label.tog:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--paper))}
+.form label.tog input{width:17px;height:17px;min-height:0;padding:0;accent-color:var(--acc);flex:none}
+.status{display:none;grid-column:1/-1;padding:15px 17px;border-radius:var(--r);font-size:14.5px;font-weight:300;line-height:1.6}
+.status.on{display:block}
+.status.err{background:#f7e3da;color:#6f2408;border:1px solid #e3bda9}
+.status.info{background:var(--field);color:var(--ink);border:1px solid var(--line)}
+.fine{grid-column:1/-1;font-size:12.5px;color:var(--faint);font-weight:300;line-height:1.6}
+@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- FAQ ---------- */
+#faq{background:var(--bg);border-top:1px solid var(--line)}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 64px;margin-top:48px;align-items:start}
+details{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:0;box-shadow:none}
+.faq details:last-child,.faq details:nth-last-child(2){border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:22px 34px 22px 0;list-style:none;position:relative;
+  font:400 17px "Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.35;transition:color .3s}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--acc)}
+summary::after{content:"";position:absolute;right:4px;top:50%;width:11px;height:1px;background:currentColor;transition:transform .35s var(--ease)}
+summary::before{content:"";position:absolute;right:9px;top:50%;width:1px;height:11px;background:currentColor;
+  transform:translateY(-5px);transition:opacity .35s,transform .35s var(--ease)}
+details[open] summary::before{opacity:0;transform:translateY(-5px) rotate(90deg)}
+details[open] summary{padding-bottom:8px;color:var(--acc)}
+details p{margin:0 0 24px;color:var(--mute);font-size:14.5px;font-weight:300;line-height:1.75;max-width:62ch}
+@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}
+  .faq details:nth-last-child(2){border-bottom:0}}
+
+/* ---------- contact ---------- */
+#contact{border-top:1px solid var(--line)}
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(34px,6vw,96px)}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:36px 0}
+.contact dt{font:500 10.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--faint);
+  padding:15px 28px 15px 0;border-top:1px solid var(--hair);align-self:stretch;display:flex;align-items:center}
+.contact dd{margin:0;color:var(--ink);font-weight:300;font-size:15.5px;padding:15px 0;border-top:1px solid var(--hair);
+  display:flex;align-items:center}
+.contact .form{margin-top:0}
+@media(max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- footer ---------- */
+.foot{background:var(--dark);color:#938779;font-size:14px;font-weight:300}
+.foot .wrap{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:40px;padding-block:72px 40px}
+.foot b{color:#fffdfa;display:block;margin-bottom:18px;font:500 10.5px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.foot a{display:block;text-decoration:none;padding:7px 0;font-size:14px;transition:color .3s}
+.foot a:hover{color:var(--acc-lt)}
+.foot .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:26px;color:#6e655c;font-size:12px;font-weight:300;line-height:1.7}
+.foot .mark{font:400 34px "Cormorant Garamond",Georgia,serif!important;color:#fffdfa;letter-spacing:.01em;
+  text-transform:none;margin-bottom:14px}
+@media(max-width:860px){.foot .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+  .foot .wrap>div:first-child{grid-column:1/-1}}
+
+/* ---------- product window ---------- */
+.scrim{position:fixed;inset:0;background:rgba(12,9,7,.62);backdrop-filter:blur(3px);z-index:40;display:none}
+.scrim.on{display:block}
+.pd{position:fixed;z-index:41;left:50%;top:3vh;transform:translateX(-50%);width:min(1180px,94vw);max-height:94vh;
+  overflow:auto;background:var(--bg);border-radius:var(--r);display:none;box-shadow:0 40px 100px -30px rgba(0,0,0,.6)}
+.pd.on{display:block}
+.pd .in{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:46px;padding:40px}
+.pd .x{position:sticky;top:14px;float:right;margin:14px 14px 0 0;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;
+  z-index:2;box-shadow:none;transition:background .3s,color .3s}
+.pd .x:hover{background:var(--ink);color:var(--bg)}
+.gal img{box-shadow:none;border-radius:var(--r);width:100%;aspect-ratio:1;object-fit:cover;background:var(--field)}
+.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.thumbs button{width:70px;height:70px;padding:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  cursor:pointer;background:none;transition:border-color .3s;opacity:.72}
+.thumbs button:hover{opacity:1}
+.thumbs button[aria-pressed=true]{border-color:var(--acc);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover;box-shadow:none;border-radius:0;aspect-ratio:auto}
+.pd .brand{margin-bottom:10px}
+.pd h3.pn{font-size:clamp(34px,3.6vw,50px);margin:0 0 8px}
+.pd .muted{font-weight:300}
+.pd .price{font-size:40px;margin-top:20px;padding-top:0}
+.st{width:100%;border-collapse:collapse;font-size:14.5px;margin:14px 0 0;font-weight:300}
+.st td{padding:12px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.st td:first-child{color:var(--faint);width:44%;font:400 10.5px Jost,sans-serif;letter-spacing:.14em;
+  text-transform:uppercase;padding-top:15px}
+
+/* "ask about this floor" - what used to be the buy flow. No quantities, no cart: the next step is a conversation. */
+.ask{margin-top:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);padding:26px;display:grid;gap:18px}
+.ask h4{font:500 10.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;margin:0;color:var(--mute)}
+.ask p{margin:-6px 0 0;font-size:14.5px;font-weight:300;line-height:1.65;color:var(--mute)}
+.ask .acts{display:grid;gap:11px}
+.ask .acts .btn{width:100%}
+.ask .fine{margin:0;font-size:12.5px;color:var(--faint);font-weight:300;line-height:1.6}
+@media(min-width:620px){.ask .acts{grid-template-columns:1fr 1fr}.ask .acts .btn.wide{grid-column:1/-1}}
+
+/* the three-way "what do you need" choice, shared by the product window and the request form */
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:20px 34px minmax(0,1fr);gap:14px;align-items:center;border:1px solid var(--line);
+  border-radius:var(--r);padding:15px 16px;cursor:pointer;background:var(--bg);transition:border-color .3s,background .3s}
+.opt:hover{border-color:var(--faint)}
+.opt:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--paper))}
+.opt input{width:18px;height:18px;min-height:0;padding:0;accent-color:var(--acc)}
+.opt .oi{width:34px;height:34px;border-radius:0;background:none;display:grid;place-items:center;color:var(--acc)}
+.opt b{display:block;font:500 13px Jost,sans-serif;line-height:1.35;letter-spacing:.01em}
+.opt small{display:block;color:var(--mute);font-size:12.5px;font-weight:300;line-height:1.55;margin-top:3px}
+
+[hidden]{display:none!important}
+.terms{display:flex;gap:13px;align-items:flex-start;padding:15px 16px;border-radius:var(--r);background:var(--paper);
+  border:1px solid var(--line);border-left:2px solid var(--acc);font-size:13px;font-weight:300;line-height:1.6}
+.terms .ic{width:18px;height:18px;color:var(--acc);margin-top:2px}
+.terms b{display:block;font:500 10.5px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+
+/* the two big contact buttons that replaced the cart */
+.textus{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.textus .btn{flex:1 1 200px}
+@media(max-width:860px){.pd{inset:0;left:0;top:0;transform:none;width:100%;max-height:100%;border-radius:0}
+  .pd .in{grid-template-columns:minmax(0,1fr);padding:18px;gap:26px}.ask{padding:18px}.gal img{aspect-ratio:4/5}}
+
+/* ---------- saving floors you like ----------
+   This is NOT a cart coming back. There are no quantities, no totals and nothing to check out:
+   it only remembers which floors caught your eye, so the quote request can name them and you do
+   not have to write them down. Kept in localStorage under gl-saved as an array of product ids. */
+.fav{position:absolute;top:12px;right:12px;z-index:2;width:38px;height:38px;border-radius:50%;
+  border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 84%,transparent);
+  backdrop-filter:blur(6px);display:grid;place-items:center;cursor:pointer;color:var(--mute);padding:0;
+  transition:color .3s,border-color .3s,background .3s,transform .3s var(--ease)}
+.fav .ic{width:17px;height:17px}
+.fav:hover{color:var(--acc);border-color:var(--acc);transform:scale(1.07)}
+.fav[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+.fav[aria-pressed=true] .ic{fill:currentColor}
+/* visible to screen readers only - the saved button shows a heart and a number, which on its own
+   would be announced as a bare digit */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;white-space:nowrap;
+  clip:rect(0 0 0 0);clip-path:inset(50%);border:0}
+.savedbtn{display:none;align-items:center;gap:7px;padding:0 13px}
+.savedbtn.on{display:inline-flex}
+.savedbtn .ic{width:16px;height:16px;fill:currentColor}
+@media(max-width:520px){.savedbtn{display:none!important}}
+/* the list of saved floors, shown at the top of the dark quote band */
+.saved{margin:0 0 34px;padding:20px 22px;border:1px solid rgba(255,255,255,.16);border-radius:var(--r);
+  background:rgba(255,255,255,.045)}
+.saved>b{display:block;font:500 10.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#cdc2b4}
+.saved ul{list-style:none;display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:14px 0 0}
+.saved li{display:flex;align-items:center;gap:4px;border:1px solid rgba(255,255,255,.2);border-radius:999px;
+  padding:6px 7px 6px 15px;font-size:13.5px;font-weight:300;color:#efe8de}
+.saved li button{background:none;border:0;color:#a89c8e;cursor:pointer;font-size:17px;line-height:1;
+  width:24px;height:24px;border-radius:50%;transition:color .25s,background .25s}
+.saved li button:hover{color:#fff;background:rgba(255,255,255,.12)}
+.saved .row{display:flex;gap:11px;flex-wrap:wrap;margin-top:16px}
+
+/* ---------- what we do: the jobs, not the products ---------- */
+/* 340px min lands on 3 columns at the 1320px content width, so six services read as 3 + 3
+   rather than 4 + 2 with a hole in it. */
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 48px;margin-top:50px;
+  border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:30px minmax(0,1fr);gap:18px;padding:28px 0;align-items:start;
+  border-bottom:1px solid var(--hair)}
+.svc .ic{width:26px;height:26px;color:var(--acc);margin-top:2px}
+.svc h3{font-size:22px;margin:0 0 6px}
+.svc p{margin:0;font-size:14px;font-weight:300;line-height:1.7;color:var(--mute)}
+/* the four things that are true of every job, as a quiet rule-separated row */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;margin-top:54px;
+  border-top:1px solid var(--line)}
+.fact{padding:26px 26px 26px 0;border-right:1px solid var(--hair)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font:400 30px "Cormorant Garamond",Georgia,serif;line-height:1.15;margin-bottom:7px}
+.fact span{display:block;font-size:13.5px;font-weight:300;line-height:1.65;color:var(--mute)}
+@media(max-width:760px){.fact{border-right:0;border-bottom:1px solid var(--hair);padding-right:0}
+  .fact:last-child{border-bottom:0}}
+
+/* ---------- where we work ---------- */
+.area{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:9px}
+.area li{border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+  font:400 11px Jost,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--mute)}
+
+/* ---------- the bar that follows you down a phone screen ----------
+   On a phone, calling or texting should never be more than one thumb away: that is how
+   contractors actually get hired. Hidden while a dialog is open so it cannot sit over it. */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:1px;background:var(--line);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.dock a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;padding:17px 10px;
+  text-decoration:none;background:var(--bg);color:var(--ink);
+  font:500 11px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.dock a.pri{background:var(--dark);color:#faf7f2}
+.dock .ic{width:17px;height:17px}
+@media(max-width:860px){.dock{display:flex}body{padding-bottom:64px}}
+body.lock .dock{display:none}
+
+/* a one-line confirmation, so saving a floor does not feel like nothing happened */
+.toast{position:fixed;left:50%;bottom:28px;z-index:45;transform:translate(-50%,16px);
+  background:var(--dark);color:#faf7f2;border:1px solid var(--line);border-radius:999px;padding:13px 24px;
+  font:500 10.5px Jost,sans-serif;letter-spacing:.15em;text-transform:uppercase;
+  opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:860px){.toast{bottom:80px}}
+
+/* dark mode: espresso-on-espresso loses, so solid fills switch to copper and the bands take a hairline.
+   This block sits last on purpose - it has to outrank the same-specificity rules above it. */
+@media(prefers-color-scheme:dark){
+  .btn.pri{background:var(--acc-lt);color:#15110d}
+  .btn.pri:hover{background:#f3ece1;color:#15110d}
+  .btn.pri:disabled{background:var(--line);color:var(--faint)}
+  .card .btn.pri{background:transparent;color:var(--ink);border-color:var(--line)}
+  .card .btn.pri:hover{background:var(--acc-lt);color:#15110d;border-color:var(--acc-lt)}
+  .chip[aria-pressed=true]{background:var(--acc-lt);border-color:var(--acc-lt);color:#15110d}
+  .btn.ghost:hover{background:var(--ink);color:var(--bg)}
+  .marq,#request,.foot{border-top:1px solid var(--line)}
+  .announce{border-bottom:1px solid var(--line)}
+  .dock a.pri{background:var(--acc-lt);color:#15110d}
+  .toast{background:var(--acc-lt);color:#15110d;border-color:var(--acc-lt)}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-install" viewBox="0 0 24 24"><path d="M4 20h16M6 16l8-8 3 3-8 8H6z"/><path d="M13 9l2-2"/></symbol>
+  <symbol id="i-measure" viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.3-.6L3 21l1.8-4.4A8.3 8.3 0 0 1 3.6 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 8.4 8.4z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.4 4.6 13a4.6 4.6 0 0 1 6.5-6.5l.9.9.9-.9A4.6 4.6 0 0 1 19.4 13z"/></symbol>
+  <symbol id="i-stairs" viewBox="0 0 24 24"><path d="M3 20h5v-4h4v-4h4V8h5"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><rect x="2" y="9" width="20" height="6" rx="1.2"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-stock" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/></symbol>
+</svg>
+
+<div class="announce">Don&rsquo;t know your square footage? <a href="#request">We measure it for you, free</a></div>
+
+<header class="top" id="topbar"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Grainline Flooring home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="3" width="32" height="8" rx="1.5" fill="#c8955f"/><rect x="1" y="13" width="20" height="8" rx="1.5" fill="#9a6b40"/><rect x="23" y="13" width="10" height="8" rx="1.5" fill="#c8955f"/><rect x="1" y="23" width="12" height="8" rx="1.5" fill="#c8955f"/><rect x="15" y="23" width="18" height="8" rx="1.5" fill="#9a5f2d"/></svg>
+    Grainline Flooring</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#shop">Floors</a><a href="#work">Services</a><a href="#how">How it works</a><a href="#install">Supply &amp; fit</a><a href="#request">Get a quote</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <a class="phone" href="tel:+15550100142" title="Placeholder phone number for this demo">(555) 010-0142</a>
+    <a class="btn ghost sm savedbtn" id="savedBtn" href="#request" title="Floors you saved"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><span id="savedCount">0</span><span class="vh"> floors saved</span></a>
+    <a class="btn pri sm book" href="sms:+15550100142">Text us</a>
+    <button class="menubtn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-menu"/></svg></button>
+  </div>
+</div></header>
+
+<section class="hero" id="top">
+  <div class="edge" aria-hidden="true"><i></i><span>Upstate South Carolina</span><i></i></div>
+  <div class="wrap">
+    <span class="eyebrow" data-rv>Vinyl &middot; Tile &middot; Laminate &middot; Hybrid</span>
+    <h1 data-rv data-d="1">Flooring <em>supplied and installed</em></h1>
+    <p class="sub" data-rv data-d="2">Name-brand waterproof vinyl plank, stone-look vinyl tile, laminate and hybrid floors from COREtec, Shaw, Parkay, Home Decorators Collection, Beauflor and Dream Home. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row" data-rv data-d="3"><a class="btn pri" href="#shop">See the floors</a><a class="btn ghost" href="#request">Get a quote</a></div>
+    <p class="from" data-rv data-d="4"><b>From $1.89 per sq. ft.</b> &middot; we measure your rooms and quote the whole job</p>
+    <p class="from promises" data-rv data-d="4">Free in-home measure &middot; Supply only or supply and fit &middot; Serving Greenville, Spartanburg &amp; 50 miles around</p>
+  </div>
+</section>
+
+<div class="marq" aria-label="Brands we carry">
+  <ul>
+    <li>COREtec</li><li>Shaw</li><li>Parkay</li><li>Home Decorators Collection</li><li>Beauflor</li><li>Dream Home</li>
+    <li>COREtec</li><li>Shaw</li><li>Parkay</li><li>Home Decorators Collection</li><li>Beauflor</li><li>Dream Home</li>
+  </ul>
+</div>
+
+<section class="band" id="shop"><div class="wrap">
+  <div class="head"><div><span class="eyebrow"><span class="num">01</span> The collection</span><h2>Every floor we carry</h2></div><p class="lede">Priced per square foot, sold by the full box. Open a floor for the full specs and pictures &mdash; then text or call us about it.</p></div>
+  <div class="filters" role="group" aria-label="Filter flooring">
+    <button class="chip" data-type="All" aria-pressed="true">All</button>
+    <button class="chip" data-type="Luxury vinyl" aria-pressed="false">Luxury vinyl</button>
+    <button class="chip" data-type="Vinyl tile" aria-pressed="false">Vinyl tile</button>
+    <button class="chip" data-type="Laminate" aria-pressed="false">Laminate</button>
+    <button class="chip" data-type="Hybrid" aria-pressed="false">Hybrid</button>
+    <select id="room" aria-label="Where it will be used"><option value="">Floor, wall or shower</option><option>Floor</option><option>Wall</option><option>Shower</option></select>
+    <select id="tone" aria-label="Color tone"><option value="">Any color tone</option><option>Light</option><option>Gray</option><option>Medium</option><option>Dark</option></select>
+    <label class="tog"><input type="checkbox" id="wp"> Waterproof only</label>
+    <select id="sort" aria-label="Sort"><option value="">Sort: featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="notsure" data-rv>
+    <div><svg class="ic"><use href="#i-measure"/></svg><div><h3>Don&rsquo;t know how much you need?</h3><p class="muted">That is our job, not yours. We come out, measure the rooms and quote the floor and the work in one price.</p></div></div>
+    <a class="btn pri" href="#request">Book a free measure</a>
+  </div>
+</div></section>
+
+<section class="band" id="how" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="head"><div><span class="eyebrow"><span class="num">02</span> How it works</span><h2>Four steps, and we do the measuring</h2></div><p class="lede">No square footage to work out, no boxes to count, no checkout. You pick a floor, we handle the rest.</p></div>
+  <ol class="how" data-rv>
+    <li><span class="n">1</span><h3>Pick a floor you like</h3><p>Browse the specs, colors and prices here, or come see the display boards in our showroom.</p></li>
+    <li><span class="n">2</span><h3>Text, call or send the form</h3><p>Tell us roughly which rooms you want done. A photo of the room helps. You do not need to know the size.</p></li>
+    <li><span class="n">3</span><h3>We measure and quote</h3><p>We come to your home, measure the rooms properly and give you one clear price covering the flooring and the work. The visit is free.</p></li>
+    <li><span class="n">4</span><h3>We supply and fit</h3><p>We deliver the floor, and our installers lay it &mdash; or you take the floor and lay it yourself.</p></li>
+  </ol>
+  <div class="how-cta"><a class="btn pri" href="#request">Get a quote</a><a class="btn ghost" href="#shop">See the floors first</a></div>
+</div></section>
+
+<section class="band" id="types" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><span class="eyebrow"><span class="num">03</span> Flooring types</span><h2>Browse by flooring type</h2></div><p class="lede" style="max-width:52ch">Not sure which one fits your room? Vinyl, vinyl tile and hybrid are 100% waterproof. Laminate gives you the deepest wood texture for living spaces.</p></div>
+  <div class="types">
+    <a class="type" href="#shop" data-filter="Luxury vinyl" data-rv data-d="0"><span class="ph"><img src="img/bayview-pine-swatch.jpg" alt="Light pine vinyl plank swatch" loading="lazy"></span><div class="cap"><div><h3>Luxury vinyl plank</h3><p>Rigid core, 100% waterproof, click-lock</p></div><span class="ar" aria-hidden="true">&rarr;</span></div></a>
+    <a class="type" href="#shop" data-filter="Vinyl tile" data-rv data-d="1"><span class="ph"><img src="img/prava-white-swatch.jpg" alt="White marble look vinyl tile swatch" loading="lazy"></span><div class="cap"><div><h3>Vinyl tile</h3><p>Stone looks for floors, walls and showers</p></div><span class="ar" aria-hidden="true">&rarr;</span></div></a>
+    <a class="type" href="#shop" data-filter="Laminate" data-rv data-d="2"><span class="ph"><img src="img/mallard-oak-swatch.jpg" alt="Medium brown oak laminate swatch" loading="lazy"></span><div class="cap"><div><h3>Laminate</h3><p>12 mm thick, AC4 rated, real wood texture</p></div><span class="ar" aria-hidden="true">&rarr;</span></div></a>
+    <a class="type" href="#shop" data-filter="Hybrid" data-rv data-d="3"><span class="ph"><img src="img/classic-gray-swatch.jpg" alt="Gray brown hybrid oak swatch" loading="lazy"></span><div class="cap"><div><h3>Hybrid resilient</h3><p>Laminate look with waterproof performance</p></div><span class="ar" aria-hidden="true">&rarr;</span></div></a>
+  </div>
+</div></section>
+
+<section class="band" id="work" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="head"><div><span class="eyebrow"><span class="num">04</span> What we do</span><h2>The jobs we take on</h2></div><p class="lede">Flooring is the product. This is the work. If your job is not on the list, ask &mdash; it probably still is.</p></div>
+  <div class="svcs" data-rv>
+    <div class="svc"><svg class="ic"><use href="#i-home"/></svg><div><h3>Whole-home flooring</h3><p>Every room in one go, with the transitions, thresholds and trim handled so the floor reads as one surface.</p></div></div>
+    <div class="svc"><svg class="ic"><use href="#i-drop"/></svg><div><h3>Kitchens, bathrooms &amp; wet rooms</h3><p>Waterproof vinyl and stone-look tile where water is a real risk, fitted with the right edges and seals.</p></div></div>
+    <div class="svc"><svg class="ic"><use href="#i-stairs"/></svg><div><h3>Stairs &amp; landings</h3><p>Treads, risers and nosings cut to fit. The fiddliest part of any flooring job, and the one most worth paying for.</p></div></div>
+    <div class="svc"><svg class="ic"><use href="#i-tools"/></svg><div><h3>Subfloor preparation</h3><p>Levelling, patching and moisture checks before anything is laid. A good floor on a bad subfloor is a bad floor.</p></div></div>
+    <div class="svc"><svg class="ic"><use href="#i-layers"/></svg><div><h3>Old floor removal &amp; disposal</h3><p>We lift the carpet, tile or laminate that is there now and take it away, so you are not left with a pile in the driveway.</p></div></div>
+    <div class="svc"><svg class="ic"><use href="#i-measure"/></svg><div><h3>Single rooms &amp; repairs</h3><p>One room, a hallway, or replacing a water-damaged section. Small jobs are still jobs.</p></div></div>
+  </div>
+  <div class="facts" data-rv data-d="1">
+    <div class="fact"><b>Free</b><span>In-home measure and quote, with no obligation to go ahead.</span></div>
+    <div class="fact"><b>One price</b><span>Flooring, delivery and labour quoted together, after we have seen the space.</span></div>
+    <div class="fact"><b>23 floors</b><span>Every one with a display board in the showroom, so you can see the real thing.</span></div>
+    <div class="fact"><b>Supply only</b><span>Happy to sell you the floor alone if you would rather fit it yourself.</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="install"><div class="wrap two">
+  <div>
+    <span class="eyebrow"><span class="num">05</span> Supply &amp; installation</span>
+    <h2>Buy the floor, or have us fit it too</h2>
+    <p class="lede" style="margin-top:14px">Tell us which one you want when you get in touch. You can decide after the measure visit &mdash; nothing is locked in.</p>
+    <div class="ways" data-rv>
+      <div class="way">
+        <span class="oi"><svg class="ic"><use href="#i-truck"/></svg></span>
+        <div><h3>Supply only</h3><p class="muted">We sell you the floor and deliver it.</p>
+          <ul><li><svg class="ic"><use href="#i-check"/></svg>You lay it yourself, or use your own fitter</li><li><svg class="ic"><use href="#i-check"/></svg>Curbside drop-off only, which includes garage or porch drop-off</li><li><svg class="ic"><use href="#i-check"/></svg>5 stairs maximum</li></ul>
+          <span class="rate">Flooring priced per sq. ft. &middot; delivery $1.00 per mile</span></div>
+      </div>
+      <div class="way">
+        <span class="oi"><svg class="ic"><use href="#i-install"/></svg></span>
+        <div><h3>Supply and install</h3><p class="muted">We sell you the floor and lay it for you.</p>
+          <ul><li><svg class="ic"><use href="#i-check"/></svg>Delivery is free when we install</li><li><svg class="ic"><use href="#i-check"/></svg>We measure first, so the price is accurate</li><li><svg class="ic"><use href="#i-check"/></svg>One quote covering the floor and the work</li></ul>
+          <span class="rate">Free delivery &middot; installation quoted after the measure visit</span></div>
+      </div>
+    </div>
+    <div class="terms" style="margin-top:22px"><svg class="ic"><use href="#i-info"/></svg><div><b>On pricing</b>The per square foot prices on this site are for the flooring itself. Installation is quoted after we measure, because it depends on the rooms, the subfloor and the amount of cutting. We do not guess at it over the phone.</div></div>
+    <p style="margin-top:26px"><a class="btn pri" href="#request">Book a free measure</a></p>
+  </div>
+  <img data-rv data-d="1" src="img/mallard-oak-photo.jpg" alt="Mallard Oak laminate planks laid out on a concrete floor" loading="lazy">
+</div></section>
+
+<section class="band" id="request"><div class="wrap mv">
+  <div>
+    <span class="eyebrow"><span class="num">06</span> Get a quote</span>
+    <h2>Tell us the room. We will do the measuring.</h2>
+    <div class="saved" id="savedBox" hidden>
+      <b>Floors you saved</b>
+      <ul id="savedList"></ul>
+      <div class="row"><a class="btn pri sm" id="savedText" href="#"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Text us this list</a><button class="btn ghost sm" type="button" id="savedClear">Clear</button></div>
+    </div>
+    <p class="lede">You do not need to know your square footage, how many boxes you need or how much waste to allow. That is what the measure visit is for, and it costs you nothing.</p>
+    <ol class="msteps" data-rv>
+      <li><i>1</i><div><b>Send us a message</b><span>Use the form, or just text us. Tell us which rooms and roughly when. A photo of the room helps us a lot.</span></div></li>
+      <li><i>2</i><div><b>We come and measure</b><span>We measure the rooms you want floored, look at the subfloor and answer your questions about the floor you like.</span></div></li>
+      <li><i>3</i><div><b>You get one clear price</b><span>The flooring, the delivery and the installation in a single quote, so you know the full cost before you decide anything.</span></div></li>
+    </ol>
+    <div class="incl"><b>Your quote covers</b><ul>
+      <li><svg class="ic"><use href="#i-check"/></svg>The right amount of flooring, worked out by us, with waste allowed for</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Delivery to your home (free when we install)</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Installation, if you want it</li></ul></div>
+    <div class="textus">
+      <a class="btn pri" href="sms:+15550100142"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Text us instead</a>
+      <a class="btn ghost" href="tel:+15550100142">Call (555) 010-0142</a>
+    </div>
+    <p class="demo" style="margin-top:14px"><b>Placeholder:</b> that phone number is an example for this demo. The owner will supply the real one.</p>
+  </div>
+  <div class="formcard" data-rv data-d="1">
+    <h3>Request a quote</h3>
+    <p class="muted">Takes about a minute. Fields marked <span style="color:var(--acc)">*</span> are required.</p>
+    <form class="form" id="requestForm" novalidate>
+      <label><span>Name <span class="req">*</span></span><input id="rName" autocomplete="name" required></label>
+      <label><span>Phone <span class="req">*</span></span><input id="rPhone" type="tel" autocomplete="tel" required></label>
+      <label class="full"><span>Email</span><input id="rEmail" type="email" autocomplete="email"></label>
+      <label class="full"><span>Address and city <span class="req">*</span></span><input id="rAddr" autocomplete="street-address" placeholder="Street address, city" required></label>
+      <label class="full"><span>Floor you are interested in</span><select id="rFloor"></select></label>
+      <fieldset class="full"><legend>What do you need?</legend>
+        <div class="opts" id="rNeed">
+          <label class="opt"><input type="radio" name="rNeed" value="Supply and install" checked><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-install"/></svg></span><span><b>Supply and install</b><small>Sell me the floor and lay it for me.</small></span></label>
+          <label class="opt"><input type="radio" name="rNeed" value="Supply only"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span><span><b>Supply only</b><small>Just the floor delivered. I will lay it myself or use my own fitter.</small></span></label>
+          <label class="opt"><input type="radio" name="rNeed" value="Not sure yet"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span><b>Not sure yet</b><small>Talk me through both and I will decide after the measure.</small></span></label>
+        </div></fieldset>
+      <fieldset class="full"><legend>Roughly how big is the space?</legend>
+        <label class="tog size-skip"><input type="checkbox" id="rNoSize" checked> I don&rsquo;t know &mdash; please measure it for me</label>
+        <label id="rSizeWrap" hidden style="margin-top:12px"><span>Approximate size <span class="muted">(square feet, or room sizes)</span></span><input id="rSize" placeholder="e.g. about 450 sq. ft., or 12 x 15 and 10 x 11"></label>
+      </fieldset>
+      <label class="full"><span>Rooms and anything else we should know <span class="muted">(optional)</span></span><textarea id="rNotes" placeholder="Which rooms, current flooring, stairs, timeline"></textarea></label>
+      <div class="full"><button class="btn pri" type="submit" style="width:100%">Send my request</button></div>
+      <div class="status" id="rStatus" role="status" aria-live="polite"></div>
+      <p class="fine">Demo notice: this form is not connected to anything yet, so it does not send your request. Until it is switched on, texting or calling is the only way to reach us.</p>
+    </form>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+  <span class="eyebrow"><span class="num">07</span> Help</span><h2>Flooring questions, answered</h2>
+  <div class="faq" data-rv>
+    <details><summary>Can I buy a floor straight from this website?</summary><p>No, and that is on purpose. There is no checkout here. This site shows you every floor we carry with its real specs and prices so you can decide what you like; the buying happens through us, by text, phone or the quote form. That way the quantity is measured rather than guessed, and you only pay for what the job actually needs.</p></details>
+    <details><summary>Do you cover my area?</summary><p>We work across Upstate South Carolina &mdash; Greenville, Spartanburg, Greer, Simpsonville, Inman, Taylors, Mauldin, Easley, Anderson, Travelers Rest, Boiling Springs, Duncan, Lyman, Fountain Inn, Woodruff, Powdersville, Landrum, Gaffney, Clemson &mdash; and about 50 miles around that, which reaches into the western corner of North Carolina. If your town is not listed, text us and we will tell you straight away rather than leave you guessing.</p></details>
+    <details><summary>I don&rsquo;t know my square footage. Is that a problem?</summary><p>Not at all &mdash; it is the normal starting point. Tell us which rooms you want floored and we come out and measure them ourselves, free. You never have to work out square feet, box counts or waste allowance.</p></details>
+    <details><summary>What is the difference between vinyl, laminate and hybrid?</summary><p>Luxury vinyl plank has a waterproof vinyl or rigid core. Vinyl tile is the same waterproof material in a stone or marble look; most of our tiles can go on floors, walls and in showers (each product page says where). Laminate has a dense wood-fiber core with a printed, textured wear surface, and is water resistant. Hybrid resilient flooring combines a laminate-style surface with a waterproof core.</p></details>
+    <details><summary>What does wear layer or AC rating mean?</summary><p>Vinyl lists its wear layer in mil (thousandths of an inch); 12 mil suits most homes and 20 mil handles heavier traffic. Laminate and hybrid use an AC rating; AC4 is rated for heavy residential and light commercial use.</p></details>
+    <details><summary>Do I have to use your installers?</summary><p>No. We are happy to supply the floor on its own and deliver it, and you can lay it yourself or bring in your own fitter. Delivery is $1.00 per mile for supply-only jobs, curbside drop-off, 5 stairs maximum.</p></details>
+    <details><summary>How much does installation cost?</summary><p>We quote it after the measure visit, never before. It depends on the rooms, the condition of the subfloor, how much cutting is involved and whether the old floor has to come up. Anyone who gives you an installation price over the phone without seeing the space is guessing.</p></details>
+    <details><summary>What happens at the free measure visit?</summary><p>We visit your home, measure the rooms you want floored, check the subfloor and talk through the floor you like. You then get one quote covering the flooring, delivery and installation. There is no charge and no obligation.</p></details>
+    <details><summary>Can I put it in a kitchen, bathroom or basement?</summary><p>Choose a floor marked 100% waterproof for wet areas. Water-resistant laminate is best kept to living rooms, bedrooms and hallways.</p></details>
+    <details><summary>Can I see the floors in person?</summary><p>Yes. Display boards for every floor on this site are set up in our showroom.</p></details>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <span class="eyebrow"><span class="num">08</span> Contact</span>
+    <h2>Text us, call us, or come in</h2>
+    <p class="lede" style="margin-top:14px">The quickest way to get an answer is a text. Send us the floor you like and a photo of the room, and we will tell you what it would take.</p>
+    <dl>
+      <dt>Text or call</dt><dd>(555) 010-0142</dd>
+      <dt>Email</dt><dd>sales@grainlineflooring.com</dd>
+      <dt>Showroom</dt><dd>100 Warehouse Way, Your City</dd>
+      <dt>Hours</dt><dd>Mon to Sat, 9 am to 6 pm</dd>
+    </dl>
+    <h3 style="font-size:24px;margin:34px 0 0">Where we work</h3>
+    <p class="muted" style="font-size:14px;font-weight:300;margin:8px 0 0">Upstate South Carolina, roughly 50 miles around Greenville and Spartanburg &mdash; including the western corner of North Carolina. Not on the list? Text us your town and we will tell you straight away.</p>
+    <ul class="area">
+      <li>Greenville</li><li>Spartanburg</li><li>Greer</li><li>Simpsonville</li><li>Inman</li>
+      <li>Taylors</li><li>Mauldin</li><li>Easley</li><li>Anderson</li><li>Travelers Rest</li>
+      <li>Boiling Springs</li><li>Duncan</li><li>Lyman</li><li>Fountain Inn</li><li>Woodruff</li>
+      <li>Powdersville</li><li>Landrum</li><li>Gaffney</li><li>Clemson</li><li>Hendersonville, NC</li>
+    </ul>
+    <div class="textus">
+      <a class="btn pri" href="sms:+15550100142"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Text us</a>
+      <a class="btn ghost" href="tel:+15550100142">Call us</a>
+    </div>
+    <p class="demo"><b>Placeholders:</b> the business name, phone, email, showroom address and hours are examples for this demo &mdash; the owner will supply the real ones. The service area above is real. Nothing is claimed here about licensing, insurance, years in business or a workmanship warranty, because those have not been confirmed yet; they are worth adding once they have, since customers look for them.</p>
+  </div>
+  <div class="formcard">
+    <h3>What to send us</h3>
+    <p class="muted">None of it is essential &mdash; send what you have and we will ask about the rest.</p>
+    <div class="incl light"><ul>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Which rooms</b> you want floored, and roughly when you want the work done</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>A photo of the room</b> &mdash; this tells us more than a measurement does</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>The floor you like</b>, if you have picked one from the collection above</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Whether you want us to fit it</b>, or just supply and deliver it</span></li>
+    </ul></div>
+    <p style="margin-top:24px"><a class="btn pri" href="#request" style="width:100%">Go to the quote form</a></p>
+    <div class="terms" style="margin-top:20px"><svg class="ic"><use href="#i-info"/></svg><div><b>Showroom</b>Every floor on this site has a display board in the showroom, so you can see and feel the real thing before you decide.</div></div>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div><b class="mark">Grainline Flooring</b>Vinyl, laminate and hybrid flooring, supplied and installed across Upstate South Carolina &mdash; Greenville, Spartanburg, Greer, Simpsonville, Inman and about 50 miles around.<br><br><a href="tel:+15550100142">(555) 010-0142</a></div>
+  <div><b>Floors</b><a href="#shop" data-filter="Luxury vinyl">Luxury vinyl plank</a><a href="#shop" data-filter="Vinyl tile">Vinyl tile</a><a href="#shop" data-filter="Laminate">Laminate</a><a href="#shop" data-filter="Hybrid">Hybrid resilient</a></div>
+  <div><b>Services</b><a href="#work">What we do</a><a href="#install">Supply only</a><a href="#install">Supply and install</a><a href="#request">Free measure visit</a></div>
+  <div><b>Help</b><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact us</a></div>
+  <p class="legal">Demo site. The business name, phone number, email and address are placeholders. There is no online checkout: flooring is sold through us, after a free measure visit.</p>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="pd" id="pd" role="dialog" aria-modal="true" aria-label="Product details"></div>
+
+<nav class="dock" aria-label="Contact">
+  <a class="pri" href="sms:+15550100142"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Text us</a>
+  <a href="tel:+15550100142">Call</a>
+  <a href="#request">Get a quote</a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+/* ---- Store settings ----
+   This site has NO checkout and no payment code, on purpose: Grainline sells as a flooring contractor,
+   through a free measure visit, so the page's job is to show the floors honestly and start a conversation.
+   What is left here is the contact details and the published delivery terms. Adding an online checkout
+   later would be a rebuild of the product window, not a flag to flip - see CLAUDE.md. */
+const STORE = {
+  phone:'(555) 010-0142',                 // placeholder - the owner will supply the real number
+  tel:'tel:+15550100142',
+  sms:'sms:+15550100142',
+  email:'sales@grainlineflooring.com',
+  /* Delivery, for now: $1.00 per mile from the store on supply-only jobs, free when we install.
+     Nothing is worked out on the page any more; this is quoted by hand after the measure visit. */
+  delivery:{ratePerMile:1.00, freeWithInstall:true, terms:'Curbside drop-off only, which includes garage or porch drop-off. Maximum 5 stairs.'}
+};
+
+const P = [
+ {id:'bayview-pine', brand:'Home Decorators Collection', name:'Bayview Pine', type:'Luxury vinyl', typeLong:'Rigid core luxury vinyl plank', tone:'Light', wp:true, sqftBox:23.8, price:2.09,
+  blurb:'Whitewashed pine with warm honey knots. A rigid core vinyl plank with an attached pad that clicks together over most subfloors.',
+  specs:[['Wear layer','12 mil'],['Total thickness','5 mm'],['Plank size','7.13 in x 48.03 in'],['Construction','Rigid core vinyl'],['Attached pad','Yes'],['Finish','Enhanced urethane'],['Installation','Click-lock'],['Water protection','100% waterproof'],['Sq. ft. per box','23.8'],['Use','Residential / light commercial'],['Model','HL0003'],['Item number','1012697613']]},
+ {id:'frozen-cliff', brand:'Parkay Floors', name:'XCC Force Frozen Cliff', type:'Luxury vinyl', typeLong:'Luxury vinyl plank (LVP)', tone:'Gray', wp:true, sqftBox:31.31, price:2.28,
+  blurb:'Soft gray oak with fine cathedral grain. A heavy 20 mil wear layer and 1 mm IXPE pad make it quiet and tough.',
+  specs:[['Wear layer','20 mil'],['AC rating','AC4'],['Overall thickness','6 mm (incl. 1 mm IXPE pad)'],['Plank size','8 in x 48 in'],['Edge type','Micro-bevel'],['Installation','Floating only'],['Water protection','100% waterproof'],['Sq. ft. per case','31.31'],['Warranty','25-yr residential / 5-yr commercial'],['SKU','XCC-PARFORFRO']]},
+ {id:'harbour-island-oak', brand:'Home Decorators Collection', name:'Harbour Island Oak', type:'Laminate', typeLong:'12 mm laminate flooring', tone:'Gray', wp:false, sqftBox:15.94, price:1.95,
+  blurb:'Weathered gray oak in a wide 8 inch plank. A thick 12 mm board made in the USA, with a solid feel underfoot.',
+  specs:[['Overall thickness','12 mm (0.47 in)'],['Plank size','8.03 in x 47.64 in'],['Coverage per carton','15.94 sq. ft.'],['Planks per carton','6'],['Country of origin','USA'],['Components','U.S. and European'],['TSCA Title VI','Compliant'],['Store SKU','1001747410'],['UPC','846184012817']]},
+ {id:'prairie-oak-624m', brand:'Beauflor, Oterra collection', name:'Prairie Oak 624M', type:'Laminate', typeLong:'12 mm laminate flooring', tone:'Medium', wp:false, sqftBox:15.94, price:1.95,
+  blurb:'Honey brown oak with knots and embossed-in-register texture, so the grain you see is the grain you feel.',
+  specs:[['AC rating','AC4'],['Overall thickness','12 mm'],['Plank size','8.03 in x 47.64 in'],['Edge type','Painted bevel (4-sided)'],['Surface texture','Embossed in register (EIR)'],['Water resistant','Yes'],['Installation','Floating only'],['Attached pad','No'],['Sq. ft. per carton','15.94'],['Planks per carton','6'],['Suitable grade','All grades (residential and light commercial)']]},
+ {id:'mallard-oak', brand:'Dream Home', name:'Mallard Oak', type:'Laminate', typeLong:'12 mm laminate with pad (DH WP)', tone:'Dark', wp:false, sqftBox:13.28, price:1.95,
+  blurb:'Rich toasted oak with dark grain lines and an attached pad for a quieter, softer floor.',
+  specs:[['Wear layer','AC4 (heavy residential)'],['Style','DH WP'],['Thickness','12 mm'],['Attached pad','Yes'],['Finish','Wood grain texture'],['Installation','Click lock (floating)'],['Water resistant','Yes'],['Sq. ft. per carton','13.28'],['Certifications','CARB Phase 2 compliant, EPA TSCA Title VI compliant'],['Warranty','Limited residential warranty']]},
+ {id:'driftwood-02036', brand:'Shaw Floors, Momentum HB', name:'Driftwood 02036', type:'Hybrid', typeLong:'Hybrid resilient flooring', tone:'Medium', wp:true, sqftBox:26.57, price:2.15,
+  blurb:'Natural light-brown oak with a calm, even grain. German-made and fully waterproof, in long 50 inch planks.',
+  specs:[['AC rating','AC4'],['Thickness','8 mm'],['Plank size','7.56 in x 50.63 in'],['Water protection','100% waterproof'],['Sq. ft. per box','26.57'],['Country of origin','Germany'],['TSCA Title VI','Compliant'],['Item number','100HB02036']]},
+ {id:'classic-gray', brand:'Shaw Floors, Momentum HB', name:'Classic Gray 05061', type:'Hybrid', typeLong:'Hybrid resilient flooring', tone:'Gray', wp:true, sqftBox:26.57, price:2.15,
+  blurb:'Greige oak with crisp grain, between warm brown and cool gray. German-made and fully waterproof.',
+  specs:[['AC rating','AC4'],['Thickness','8 mm'],['Plank size','7.56 in x 50.63 in'],['Water protection','100% waterproof'],['Sq. ft. per box','26.57'],['Country of origin','Germany'],['TSCA Title VI','Compliant'],['Item number','100HB05061']]},
+ {id:"prava-white", brand:"COREtec / Shaw Industries", name:"Prava White", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Light", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Bright white marble look with fine gray veining running on the diagonal. Clean and airy on a floor, a feature wall or in a shower.",
+  specs:[["Color","Prava — White"],["Model","VV737-1224D"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"bond-gray", brand:"COREtec / Shaw Industries", name:"Bond Gray", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Gray", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Deep gray stone look with long horizontal streaks, like honed slate. Bold on a shower wall, a fireplace or a floor.",
+  specs:[["Collection","COREtec WALL"],["Color","Bond — Gray"],["Model","VV737-1224C"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"astrall-beige", brand:"COREtec / Shaw Industries", name:"Astrall Beige", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Light", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Warm cream and beige with soft brown streaking, like polished travertine. Brightens a floor, wall or shower.",
+  specs:[["Color","Astrall — Beige"],["Model","VV737-1224B"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"azar-brown", brand:"COREtec / Shaw Industries", name:"Azar Brown", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Medium", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Earthy brown and taupe with a rough, hand-troweled stone texture. Cozy and natural for floors, walls and showers.",
+  specs:[["Color","Azar — Brown"],["Model","VV737-1224K"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"magnus-gray", brand:"COREtec / Shaw Industries", name:"Magnus Gray", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Gray", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Light warm gray with a textured slate surface. An easy neutral that works in any room.",
+  specs:[["Color","Magnus — Gray"],["Model","VV737-1224I"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"industria-gray", brand:"COREtec / Shaw Industries", name:"Industria Gray", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Dark", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Dark gray-brown concrete look with a soft, cloudy finish. Modern and understated.",
+  specs:[["Color","Industria — Gray"],["Model","VV737-1224H"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"sansa-beige", brand:"COREtec / Shaw Industries", name:"Sansa Beige", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Medium", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Sandy beige with a soft plaster look. Warm without feeling yellow.",
+  specs:[["Collection","COREtec WALL"],["Color","Sansa — Beige"],["Model","VV737-1224G"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"serpa", brand:"COREtec / Shaw Industries", name:"Serpa", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Light", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Pale cream and white with fine gray streaks, like honed limestone. Light and calm.",
+  specs:[["Color","Serpa"],["Model","VV737-1224A"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"orial-gray", brand:"COREtec / Shaw Industries", name:"Orial Gray", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Gray", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Smooth medium gray concrete look with a soft, even finish. A quiet backdrop for any style.",
+  specs:[["Color","Orial — Gray"],["Model","VV737-1224F"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"omnia", brand:"COREtec / Shaw Industries", name:"Omnia", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Gray", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"Warm gray stone with a natural slate texture and gentle tone changes from tile to tile.",
+  specs:[["Color","Omnia"],["Model","VV737-1224J"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"mora-gray", brand:"COREtec / Shaw Industries", name:"Mora Gray", type:'Vinyl tile', typeLong:"12 x 24 in luxury vinyl plank for floors, walls and showers", tone:"Light", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:20, price:2.15,
+  blurb:"White marble with bold gray veins that sweep across each tile. A statement for a shower or feature wall.",
+  specs:[["Collection","COREtec WALL"],["Color","Mora — Gray"],["Model","VV737-1224E"],["Product type","Luxury vinyl plank"],["Construction","Rigid-core vinyl"],["Appearance","Stone look"],["Thickness","4.5 mm"],["Wear layer","12 mil"],["Tile width","12 in"],["Tile length","24 in"],["Edge type","Beveled"],["Finish","UV coating"],["Installation","Glue-down"],["Water protection","100% waterproof"],["Pieces per box","10"],["Sq. ft. per box","20"],["Applications","Floor, walls, showers"]]},
+ {id:"prava-6x12", brand:"COREtec Floors", name:"Prava 6x12 Tile", type:'Vinyl tile', typeLong:"6 x 12 in luxury vinyl tile for floors, walls and showers", tone:"Light", wp:true, rooms:["Floor", "Wall", "Shower"], sqftBox:10, price:1.99,
+  blurb:"The Prava white marble look in a smaller 6 x 12 in format. Great for subway-style walls, floors and showers.",
+  specs:[["Color / finish","Prava"],["Item code","0612D"],["Product type","Luxury vinyl"],["Manufacturer","COREtec"],["Thickness","4.5 mm"],["Wear layer","20 mil"],["Tile size","6 x 12 in"],["Edge type","Micro-bevel"],["Installation","Glue down"],["Water protection","Waterproof"],["Sq. ft. per case","10"],["Warranty","10 years"],["Applications","Floors, walls, showers"]]},
+ {id:"bond-6x12", brand:"COREtec Floors", name:"Bond 6x12 Wall Tile", type:'Vinyl tile', typeLong:"6 x 12 in luxury vinyl tile for walls", tone:"Gray", wp:true, rooms:["Wall"], sqftBox:10, price:1.89,
+  blurb:"Gray streaked stone look in a 6 x 12 in wall tile. Lay it in a brick pattern for a modern subway feel. The store tag lists this size for walls.",
+  specs:[["Manufacturer","COREtec"],["Color / code","Bond / 0612C"],["Style","VV738"],["Product type","Luxury vinyl tile"],["Application","Walls"],["Tile width","6 in"],["Tile length","12 in"],["Thickness","4.5 mm"],["Wear layer","20 mil"],["Water protection","Waterproof"],["Edge type","Micro-beveled"],["Installation","Glue down"],["Coverage per carton","10 sq. ft."],["Warranty","10 years"],["Tile format","Rectangular"]]},
+ {id:"thea-6x12", brand:"COREtec Floors", name:"Thea 6x12 Wall Tile", type:'Vinyl tile', typeLong:"6 x 12 in luxury vinyl tile for walls", tone:"Light", wp:true, rooms:["Wall"], sqftBox:10, price:1.89,
+  blurb:"Soft white marble look with light gray veining, in a 6 x 12 in wall tile. The store tag lists this size for walls.",
+  specs:[["Manufacturer","COREtec"],["Color / code","Thea / 0612L"],["Style","VV738"],["Product type","Luxury vinyl tile"],["Application","Walls"],["Tile width","6 in"],["Tile length","12 in"],["Thickness","4.5 mm"],["Wear layer","20 mil"],["Water protection","Waterproof"],["Edge type","Micro-beveled"],["Installation","Glue down"],["Coverage per carton","10 sq. ft."],["Warranty","10 years"],["Tile format","Rectangular"]]},
+ {id:"mora-6x12", brand:"COREtec Floors", name:"Mora 6x12 Wall Tile", type:'Vinyl tile', typeLong:"6 x 12 in luxury vinyl tile for walls", tone:"Light", wp:true, rooms:["Wall"], sqftBox:10, price:1.89,
+  blurb:"White marble look with sweeping gray veins, in a 6 x 12 in wall tile. The store tag lists this size for walls.",
+  specs:[["Manufacturer","COREtec"],["Color / code","Mora / 0612E"],["Style","VV738"],["Product type","Luxury vinyl tile"],["Application","Walls"],["Tile width","6 in"],["Tile length","12 in"],["Thickness","4.5 mm"],["Wear layer","20 mil"],["Water protection","Waterproof"],["Edge type","Micro-beveled"],["Installation","Glue down"],["Coverage per carton","10 sq. ft."],["Warranty","10 years"],["Tile format","Rectangular"]]},
+ {id:"serpa-6x12", brand:"COREtec Floors", name:"Serpa 6x12 Wall Tile", type:'Vinyl tile', typeLong:"6 x 12 in luxury vinyl tile for walls", tone:"Light", wp:true, rooms:["Wall"], sqftBox:10, price:1.89,
+  blurb:"Pale cream stone look with fine gray streaks, in a 6 x 12 in wall tile. The store tag lists this size for walls.",
+  specs:[["Manufacturer","COREtec"],["Color / code","Serpa / 0612A"],["Style","VV738"],["Product type","Luxury vinyl tile"],["Application","Walls"],["Tile width","6 in"],["Tile length","12 in"],["Thickness","4.5 mm"],["Wear layer","20 mil"],["Water protection","Waterproof"],["Edge type","Micro-beveled"],["Installation","Glue down"],["Coverage per carton","10 sq. ft."],["Warranty","10 years"],["Visual","Stone look"]]},
+];
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => '$' + n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const boxPrice = p => Math.round(p.price*p.sqftBox*100)/100;
+const priceText = p => p.price == null ? 'Price coming soon' : money(p.price) + '<span class="unit"> /sq. ft.</span>';
+const byId = id => P.find(p => p.id === id);
+const keySpecs = p => { const wl=p.specs.find(s=>/^(Wear layer|AC rating)$/.test(s[0])); const th=(p.specs.find(s=>/thickness/i.test(s[0]))||['',''])[1].split(' (')[0];
+  return [wl ? (wl[0]==='AC rating' ? wl[1]+' rated' : wl[1].replace(' (heavy residential)','')+(wl[1].startsWith('AC')?' rated':' wear layer')) : null, th, p.wp ? 'Waterproof' : 'Water resistant', p.rooms ? (p.rooms.length>2 ? 'Floor, wall, shower' : 'Walls') : null].filter(Boolean); };
+const ico = (id, cls='ic') => `<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
+/* a text message that already says what it is about, so the customer only has to hit send */
+const smsAbout = name => STORE.sms + '?body=' + encodeURIComponent('Hi, I am interested in ' + name + '. Could you tell me more?');
+
+/* ---- saved floors ----
+   Deliberately NOT a cart: no quantities, no totals, nothing to buy. It only remembers which
+   floors someone liked so the quote request can name them. Storage may throw (private mode,
+   full quota), so every touch is wrapped and the page works fine with none of it. */
+let saved = [], floorTouched = false;
+try { saved = JSON.parse(localStorage.getItem('gl-saved') || '[]').filter(id => byId(id)); } catch (e) { saved = []; }
+const saveFavs = () => { try { localStorage.setItem('gl-saved', JSON.stringify(saved)); } catch (e) {} };
+const isSaved = id => saved.includes(id);
+
+let toastT;
+function toast(msg){
+  const t = $('#toast'); if(!t) return;
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600);
+}
+function renderSaved(){
+  const list = saved.map(byId).filter(Boolean);
+  $('#savedCount').textContent = list.length;
+  $('#savedBtn').classList.toggle('on', list.length > 0);
+  $('#savedBox').hidden = list.length === 0;
+  $('#savedList').innerHTML = list.map(p =>
+    `<li>${esc(p.name)}<button type="button" data-unsave="${p.id}" aria-label="Remove ${esc(p.name)} from your saved floors">&times;</button></li>`).join('');
+  $('#savedText').href = STORE.sms + '?body=' + encodeURIComponent(
+    'Hi, I am interested in these floors: ' + list.map(p => p.name).join(', ') + '. Could you give me a quote?');
+  /* The form's floor picker mirrors the list - one saved floor selects it, several reset it to
+     "not sure yet", since the saved list right above already names them all. It stops mirroring
+     the moment someone picks a floor themselves, so we never overwrite a deliberate choice. */
+  const sel = $('#rFloor');
+  if(sel && !floorTouched) sel.value = list.length === 1 ? list[0].name : '';
+  $$('.fav').forEach(b => b.setAttribute('aria-pressed', isSaved(b.dataset.fav)));
+  const pf = $('#pdFav');                                  // only exists while a product window is open
+  if(pf){ const on = isSaved(pf.dataset.fav);
+    pf.querySelector('span').textContent = on ? 'Saved to your list' : 'Save this floor';
+    pf.setAttribute('aria-pressed', on); }
+}
+function toggleSave(id){
+  const p = byId(id); if(!p) return;
+  if(isSaved(id)){ saved = saved.filter(x => x !== id); toast('Removed ' + p.name); }
+  else { saved.push(id); toast('Saved ' + p.name + ' — see your list under Get a quote'); }
+  saveFavs(); renderSaved();
+}
+
+/* remember what had focus so closing the product window puts it back */
+let lastFocus = null;
+const syncLock = () => document.body.classList.toggle('lock', $('#pd').classList.contains('on'));
+
+/* catalog */
+const state = {type:'All', room:'', tone:'', wp:false, sort:''};
+function renderGrid(){
+  const list = P.filter(p => (state.type==='All'||p.type===state.type) && (!state.room||(p.rooms||['Floor']).includes(state.room)) && (!state.tone||p.tone===state.tone) && (!state.wp||p.wp));
+  if(state.sort) list.sort((a,b)=> state.sort==='lo' ? a.price-b.price : b.price-a.price);
+  $('#count').textContent = list.length + (list.length===1?' product':' products');
+  $('#grid').innerHTML = list.length ? list.map(p => `
+    <article class="card">
+      <div class="pic" data-open="${p.id}" role="button" tabindex="0" aria-label="View ${esc(p.name)}">
+        <img src="img/${p.id}-swatch.jpg" alt="${esc(p.name)} ${p.rooms?'tile':'plank'} swatch" loading="lazy">
+        <img class="alt" src="img/${p.id}-photo.jpg" alt="" loading="lazy" style="object-position:center 65%">
+        <span class="tag">${esc(p.type==='Luxury vinyl'?'Vinyl plank':p.type)}</span>
+      </div>
+      <button class="fav" data-fav="${p.id}" aria-pressed="false" aria-label="Save ${esc(p.name)}" title="Save this floor">${ico('i-heart')}</button>
+      <div class="body">
+        <span class="brand">${esc(p.brand)}</span>
+        <h3>${esc(p.name)}</h3>
+        <div class="specs">${keySpecs(p).map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+        <div class="price">${priceText(p)}<small>${money(boxPrice(p))} per box &middot; ${p.sqftBox} sq. ft.</small></div>
+        <button class="btn pri" data-open="${p.id}">View details</button>
+      </div>
+    </article>`).join('') : '<p class="empty">No floors match. Try clearing a filter.</p>';
+  renderSaved();                      // the cards were just rebuilt, so the hearts need their state back
+}
+function setType(t){ state.type=t; $$('.chip').forEach(c=>c.setAttribute('aria-pressed', c.dataset.type===t)); renderGrid(); }
+
+const SCENES = {Floor:[['floor','Show it on a floor']], Wall:[['wall','Show it on a wall']], Shower:[]};
+const galleryOf = p => [[`img/${p.id}-photo.jpg`, 'Show laid-out photo with specs'], [`img/${p.id}-swatch.jpg`, 'Show close-up swatch']]
+  .concat((p.rooms||[]).flatMap(r => SCENES[r].map(([k,l]) => [`img/${p.id}-${k}.jpg`, l])));
+
+/* product window: pictures, specs, price - then a way to talk to a person. No quantities, no cart. */
+function openProduct(id){
+  const p = byId(id); if(!p) return;
+  lastFocus = document.activeElement;
+  $('#pd').innerHTML = `<button class="x" id="pdX" aria-label="Close">&times;</button>
+  <div class="in">
+    <div class="gal"><img id="mainImg" src="img/${p.id}-photo.jpg" alt="${esc(p.name)} ${p.rooms?'tiles':'planks'} laid out on a concrete floor">
+      <div class="thumbs">${galleryOf(p).map((g,i)=>`<button aria-pressed="${i===0}" data-src="${g[0]}" aria-label="${esc(g[1])}"><img src="${g[0]}" alt=""></button>`).join('')}</div>
+      ${p.rooms?'<p class="muted" style="font-size:12.5px;margin-top:8px">Pattern and grain come from our own photos of this tile; the color is matched to COREtec&rsquo;s published swatch for it. Room pictures show the tile placed onto free stock photos of a kitchen (HONG SON) and a room (Peter Vang), via Pexels &mdash; they are not photos of an installed floor. Real tile colors vary a little from box to box.</p>':''}</div>
+    <div>
+      <span class="brand">${esc(p.brand)}</span>
+      <h3 class="pn">${esc(p.name)}</h3>
+      <div class="muted">${esc(p.typeLong)}</div>
+      <p style="margin-top:10px">${esc(p.blurb)}</p>
+      <div class="price">${priceText(p)}<small>${money(boxPrice(p))} per box of ${p.sqftBox} sq. ft. &middot; flooring only, installation quoted separately</small></div>
+
+      <div class="ask">
+        <h4>Interested in this floor?</h4>
+        <p>Send us a message and we will take it from there. You do not need to know your square footage &mdash; we measure the rooms ourselves, free of charge, and quote the floor and the work together.</p>
+        <div class="acts">
+          <a class="btn pri" href="${smsAbout(p.name)}">${ico('i-chat')} Text us about it</a>
+          <a class="btn ghost" href="${STORE.tel}">Call ${esc(STORE.phone)}</a>
+          <button type="button" class="btn ghost wide" data-quote="${p.id}">Request a free measure &amp; quote</button>
+          <button type="button" class="btn ghost wide" data-fav="${p.id}" id="pdFav">${ico('i-heart')} <span>Save this floor</span></button>
+        </div>
+        <p class="fine">The phone number is a placeholder for this demo.</p>
+      </div>
+
+      <table class="st"><tbody>${p.specs.map(s=>`<tr><td>${esc(s[0])}</td><td>${esc(s[1])}</td></tr>`).join('')}</tbody></table>
+    </div>
+  </div>`;
+
+  $('#pdX').onclick = closeAll;
+  $('#pd').querySelectorAll('.thumbs button').forEach(b=>b.onclick=()=>{ $('#mainImg').src=b.dataset.src; $('#pd').querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b)); });
+  $('#pd').scrollTop = 0;
+  renderSaved();                      // sets the Save button's label to match what is already saved
+  $('#pd').classList.add('on'); $('#scrim').classList.add('on'); syncLock(); $('#pdX').focus();
+}
+function closeAll(){ ['#pd','#scrim'].forEach(s=>$(s).classList.remove('on')); syncLock(); if(lastFocus && lastFocus.focus){ try{ lastFocus.focus({preventScroll:true}); }catch(e){} } lastFocus=null; }
+function goTo(sel, focusSel){ closeAll(); const el=$(sel); if(el){ el.scrollIntoView(); if(focusSel) setTimeout(()=>{ const f=$(focusSel); f && f.focus({preventScroll:true}); },350); } }
+
+/* events */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-fav],[data-unsave],[data-open],[data-filter],[data-quote],.chip');
+  if(!t) return;
+  if(t.dataset.fav !== undefined) toggleSave(t.dataset.fav);          // before data-open: the heart sits on the card
+  else if(t.dataset.unsave !== undefined) toggleSave(t.dataset.unsave);
+  else if(t.dataset.open) openProduct(t.dataset.open);
+  else if(t.dataset.quote!==undefined){ const p=byId(t.dataset.quote); if(p) $('#rFloor').value = p.name; goTo('#request','#rName'); }
+  else if(t.dataset.filter) setType(t.dataset.filter);
+  else if(t.classList.contains('chip')) setType(t.dataset.type);
+});
+document.addEventListener('keydown', e => { if(e.key==='Escape'){ closeAll(); $('#topbar').classList.remove('open'); } if(e.key==='Enter' && e.target.matches('.pic')) openProduct(e.target.dataset.open); });
+$('#room').onchange = e => { state.room=e.target.value; renderGrid(); };
+$('#tone').onchange = e => { state.tone=e.target.value; renderGrid(); };
+$('#wp').onchange = e => { state.wp=e.target.checked; renderGrid(); };
+$('#sort').onchange = e => { state.sort=e.target.value; renderGrid(); };
+$('#scrim').onclick = closeAll;
+$('#savedClear').onclick = () => { saved = []; saveFavs(); renderSaved(); toast('Saved floors cleared'); };
+$('#menuBtn').onclick = () => { const t=$('#topbar'); const o=t.classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded',o); };
+$('#nav').addEventListener('click', e => { if(e.target.closest('a')){ $('#topbar').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded',false); } });
+
+/* the one request form. Not connected to a server yet, so we validate, then say plainly that nothing was sent. */
+$('#rFloor').innerHTML = '<option value="">Not sure yet - help me choose</option>' + P.map(p=>`<option>${esc(p.name)}</option>`).join('');
+/* "I don't know my square footage" is the DEFAULT and is checked on load: the size box only appears if
+   the customer unticks it. The owner measures; nobody should be made to guess here. */
+$('#rFloor').addEventListener('change', () => { floorTouched = true; });
+const sizeToggle = () => { $('#rSizeWrap').hidden = $('#rNoSize').checked; };
+$('#rNoSize').onchange = sizeToggle; sizeToggle();
+const emailOk = v => /^\S+@\S+\.\S+$/.test(v.trim());
+function status(el, kind, msg){ el.className = 'status on ' + kind; el.textContent = msg; }
+$('#requestForm').onsubmit = e => {
+  e.preventDefault();
+  const miss = [['#rName','your name'],['#rPhone','a phone number'],['#rAddr','your address and city']].filter(([s])=>!$(s).value.trim()).map(x=>x[1]);
+  if($('#rEmail').value.trim() && !emailOk($('#rEmail').value)) miss.push('a valid email (or leave it blank)');
+  if(miss.length) return status($('#rStatus'),'err','Please add ' + (miss.length>1 ? miss.slice(0,-1).join(', ') + ' and ' + miss[miss.length-1] : miss[0]) + '.');
+  status($('#rStatus'),'info','Thanks, your details look complete. This demo form is not connected yet, so nothing has been sent. Please text or call ' + STORE.phone + ' (placeholder number) and we will pick it up from there.');
+};
+
+renderGrid();
+
+}
+</script>
+<script>
+/* Presentation only: reveal-on-scroll and a header that tightens once you leave the hero.
+   Everything here is progressive - with JS off or reduced motion on, the page is already complete. */
+{
+  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const items = document.querySelectorAll('[data-rv]');
+  if(calm || !('IntersectionObserver' in window)){
+    items.forEach(el => el.classList.add('rv'));
+  } else {
+    const io = new IntersectionObserver((es) => {
+      for(const e of es) if(e.isIntersecting){ e.target.classList.add('rv'); io.unobserve(e.target); }
+    }, {rootMargin:'0px 0px -12% 0px', threshold:.08});
+    items.forEach(el => io.observe(el));
+    addEventListener('load', () => {          // anything already on screen should not wait for a scroll
+      items.forEach(el => { if(el.getBoundingClientRect().top < innerHeight) el.classList.add('rv'); });
+    });
+  }
+  const top = document.getElementById('topbar');
+  const onScroll = () => top.classList.toggle('sm', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+}
+</script>
+</body>
+</html>
