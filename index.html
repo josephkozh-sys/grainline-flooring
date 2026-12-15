@@ -481,10 +481,21 @@ details p{margin:0 0 24px;color:var(--mute);font-size:14.5px;font-weight:300;lin
   overflow:auto;background:var(--bg);border-radius:var(--r);display:none;box-shadow:0 40px 100px -30px rgba(0,0,0,.6)}
 .pd.on{display:block}
 .pd .in{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:46px;padding:40px}
-.pd .x{position:sticky;top:14px;float:right;margin:14px 14px 0 0;width:44px;height:44px;border-radius:50%;
+/* The close button must stay OUT of the layout.
+   It used to be float:right, and because .in is a grid - an independent formatting context, which is
+   required not to overlap a float - the whole grid shrank by the float's 58px for its entire height
+   instead of flowing under it. That left a dead column down the right-hand side of the product window
+   with the X stranded in it, worst on a phone where 58px is a sixth of the screen.
+   Sticky (not fixed) keeps it in view as the window scrolls; margin-left:auto puts it right; and the
+   -58px bottom margin cancels its own height plus top margin so it claims no vertical space either.
+   It now sits over the top-right of the picture, which is where a close button belongs. */
+.pd .x{position:sticky;top:14px;z-index:3;display:block;margin:14px 14px -58px auto;
+  width:44px;height:44px;border-radius:50%;
   border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;
-  z-index:2;box-shadow:none;transition:background .3s,color .3s}
+  box-shadow:none;transition:background .3s,color .3s}
 .pd .x:hover{background:var(--ink);color:var(--bg)}
+/* On two columns the X sits over the top of the info column, where only the brand line reaches. */
+.pd .brand{padding-right:50px}
 .gal img{box-shadow:none;border-radius:var(--r);width:100%;aspect-ratio:1;object-fit:cover;background:var(--field)}
 .thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
 .thumbs button{width:70px;height:70px;padding:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
