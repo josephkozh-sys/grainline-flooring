@@ -1086,7 +1086,10 @@ const SCENES = {Floor:[['floor','Show it on a floor']], Wall:[['wall','Show it o
 const galleryOf = p => [[`img/${p.id}-photo.jpg`, 'Show laid-out photo with specs'], [`img/${p.id}-swatch.jpg`, 'Show close-up swatch']]
   /* A product with no `rooms` is a plank floor, so it gets the floor scene - the same default the grid
      filter uses on the line above. All 23 products therefore show the floor in a real room. */
-  .concat((p.rooms||['Floor']).flatMap(r => SCENES[r].map(([k,l]) => [`img/${p.id}-${k}.jpg`, l])));
+  .concat((p.rooms||['Floor']).flatMap(r => SCENES[r].map(([k,l]) => [`img/${p.id}-${k}.jpg`, l])))
+  /* The seven plank floors also get a kitchen. This is appended rather than added to `rooms`, because
+     `rooms` drives the room filter chips in the grid and there is no "Kitchen" chip to filter on. */
+  .concat(p.rooms ? [] : [[`img/${p.id}-kitchen.jpg`, 'Show it in a kitchen']]);
 
 /* product window: pictures, specs, price - then a way to talk to a person. No quantities, no cart. */
 function openProduct(id){
@@ -1098,7 +1101,7 @@ function openProduct(id){
       <div class="thumbs">${galleryOf(p).map((g,i)=>`<button aria-pressed="${i===0}" data-src="${g[0]}" aria-label="${esc(g[1])}"><img src="${g[0]}" alt=""></button>`).join('')}</div>
       <p class="muted" style="font-size:12.5px;margin-top:8px">${p.rooms
         ? 'Pattern and grain come from our own photos of this tile; the color is matched to COREtec&rsquo;s published swatch for it. Room pictures show the tile placed onto free stock photos of a kitchen (HONG SON) and a room (Peter Vang), via Pexels &mdash; they are not photos of an installed floor. Real tile colors vary a little from box to box.'
-        : 'Color and grain come from our own photos of these boards. The room picture shows this floor laid into a free stock photo of an empty room (Peter Vang, via Pexels) &mdash; it is not a photo of a floor we installed. Real colors vary a little from box to box.'}</p></div>
+        : 'Color and grain come from our own photos of these boards. The room pictures show this floor laid into free stock photos of an empty room (Peter Vang) and a kitchen (Curtis Adams), via Pexels &mdash; they are not photos of a floor we installed. Real colors vary a little from box to box.'}</p></div>
     <div>
       <span class="brand">${esc(p.brand)}</span>
       <h3 class="pn">${esc(p.name)}</h3>
