@@ -323,6 +323,28 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,cu
   background:var(--paper);padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;
   transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .card .pic:hover::after,.card .pic:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+/* Phones get TWO floors to a row, always.
+   auto-fill with a 272px minimum drops to a single column below about 638px, which turned the whole
+   catalog into one enormous photo per screen - you could not compare anything or get a sense of the
+   range without endless scrolling. Below 640px the column count is therefore fixed at 2 and the card
+   furniture shrinks to suit a ~160px card: smaller type, a tighter heart, and only the two most
+   useful spec chips (wear layer and thickness) instead of four stacked ones. */
+@media(max-width:640px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 13px}
+  .card .body{padding-top:13px;margin-top:13px}
+  .card .brand{font-size:8.5px;letter-spacing:.13em;margin-bottom:5px}
+  .card h3{font-size:18px;margin-bottom:7px;line-height:1.2}
+  .specs{gap:5px;margin-bottom:11px}
+  .specs span{font-size:9px;letter-spacing:.04em;padding:3px 7px}
+  .specs span:nth-child(n+3){display:none}
+  .price{font-size:23px}
+  .price .unit{font-size:9px;letter-spacing:.1em}
+  .price small{font-size:10.5px;margin-top:4px}
+  .card .btn{margin-top:13px;padding:0 10px;font-size:9.5px;letter-spacing:.1em;min-height:42px}
+  .fav{top:8px;right:8px;width:32px;height:32px}
+  .fav .ic{width:15px;height:15px}
+  .tag{top:10px;font-size:8px;padding:4px 8px;letter-spacing:.14em}
+}
 .empty{padding:70px 0;text-align:center;color:var(--mute);font-weight:300;grid-column:1/-1}
 .notsure{display:flex;gap:24px 36px;align-items:center;justify-content:space-between;flex-wrap:wrap;
   margin-top:72px;padding:40px 0 0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
@@ -650,12 +672,12 @@ body.lock .dock{display:none}
 <section class="hero" id="top">
   <div class="edge" aria-hidden="true"><i></i><span>Upstate South Carolina</span><i></i></div>
   <div class="wrap">
-    <span class="eyebrow" data-rv>Vinyl &middot; Tile &middot; Laminate &middot; Hybrid</span>
+    <span class="eyebrow" data-rv>Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
     <h1 data-rv data-d="1">Flooring <em>supplied and installed</em></h1>
     <p class="sub" data-rv data-d="2">Name-brand waterproof vinyl plank, stone-look vinyl tile, laminate and hybrid floors from COREtec, Shaw, Parkay, Home Decorators Collection, Beauflor and Dream Home. We supply the floor &mdash; and we can lay it for you.</p>
     <div class="row" data-rv data-d="3"><a class="btn pri" href="#shop">See the floors</a><a class="btn ghost" href="#request">Get a quote</a></div>
     <p class="from" data-rv data-d="4"><b>From $1.89 per sq. ft.</b> &middot; we measure your rooms and quote the whole job</p>
-    <p class="from promises" data-rv data-d="4">Free in-home measure &middot; Supply only or supply and fit &middot; Serving Greenville, Spartanburg &amp; 50 miles around</p>
+    <p class="from promises" data-rv data-d="4">Free in-home measure &middot; Supply only or supply and fit &middot; Serving 50 miles around Upstate SC</p>
   </div>
 </section>
 
