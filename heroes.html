@@ -1,0 +1,391 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Grainline Flooring — ten opening screens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..600;1,300..500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f0e6,#15110d); --paper:light-dark(#fffdf8,#1b1713);
+  --ink:light-dark(#201810,#f3ece1); --mute:light-dark(#6f6354,#a89c8d);
+  --line:light-dark(#e1d6c3,#2d2822); --hair:light-dark(#ece3d4,#262119);
+  --dark:light-dark(#201710,#0e0b08);
+  --acc:light-dark(#9a5f2d,#d2a269); --acc-hi:#7f4c22; --acc-lt:#d2a269;
+  --r:3px; --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:clamp(20px,5vw,64px)}
+h1,h2,.disp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300}
+.eyebrow{display:block;font:400 11px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid transparent;
+  border-radius:var(--r);font:400 11.5px Jost,sans-serif;letter-spacing:.17em;text-transform:uppercase;text-decoration:none;
+  cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.cap{position:absolute;right:14px;bottom:12px;z-index:3;font:300 10px Jost,sans-serif;letter-spacing:.11em;
+  text-transform:uppercase;color:rgba(255,255,255,.62);text-align:right;line-height:1.5}
+.cap.ink{color:var(--mute)}
+
+/* ---------- the picker chrome ---------- */
+.intro{padding:clamp(40px,7vw,86px) 0 clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+.intro h1{font-size:clamp(34px,6vw,62px);line-height:1.02;letter-spacing:-.02em;max-width:17ch}
+.intro h1 em{font-style:italic;color:var(--acc)}
+.intro p{margin-top:18px;max-width:62ch;color:var(--mute);font-size:15px}
+.intro .eyebrow{color:var(--acc)}
+.lab{position:sticky;top:0;z-index:40;background:var(--dark);color:#f3ece1;
+  display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  padding:13px clamp(20px,5vw,64px);border-top:1px solid var(--acc)}
+.lab b{font:400 12px Jost,sans-serif;letter-spacing:.2em;color:var(--acc-lt)}
+.lab strong{font:400 13.5px Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.lab span{font:300 12.5px Jost,sans-serif;color:#a89c8e;flex:1 1 320px;letter-spacing:.02em;text-transform:none}
+.opt{position:relative}
+.demo{position:relative;isolation:isolate}
+.foot{padding:clamp(40px,7vw,80px) 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot b{color:var(--ink);font-weight:400}
+
+/* ---------- shared hero bones ---------- */
+.h{position:relative;overflow:hidden;color:#fff;min-height:min(86svh,760px);display:flex}
+.h .wrap{position:relative;z-index:2;width:100%}
+.h h2{font-size:clamp(42px,7.4vw,96px);line-height:.98;letter-spacing:-.02em;max-width:15ch}
+.h h2 em{font-style:italic;color:var(--acc-lt)}
+.h .sub{font-size:clamp(14.5px,1.3vw,17px);max-width:46ch;margin:24px 0 32px;color:#e4dbd0;line-height:1.7}
+.h .eyebrow{color:var(--acc-lt)}
+.h .btn.pri{background:#faf7f2;color:#201710}
+.h .btn.pri:hover{background:var(--acc-hi);color:#fff}
+.h .btn.gh{color:#fff;border-color:rgba(255,255,255,.45)}
+.h .btn.gh:hover{background:#fff;color:#201710}
+.h .from{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.17);
+  font:300 12.5px Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9bdaf}
+.h .from b{color:#fff;font-weight:400}
+.shot{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;z-index:0}
+
+/* ---------- 01 room photo, bottom-anchored ---------- */
+.h1{align-items:flex-end}
+.h1 .shot{background-image:url(img/mallard-oak-kitchen.jpg)}
+.h1::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(8deg,rgba(14,10,7,.94) 14%,rgba(14,10,7,.55) 52%,rgba(14,10,7,.08) 92%)}
+.h1 .wrap{padding-block:clamp(44px,7vw,80px)}
+
+/* ---------- 02 split: type left, photo right ---------- */
+.h2{min-height:min(86svh,760px);display:grid;grid-template-columns:1.05fr 1fr;color:var(--ink);background:var(--bg)}
+.h2 .pane{display:flex;align-items:center;padding:clamp(34px,5vw,72px) 0}
+.h2 .pane .inner{padding-inline:clamp(20px,4.6vw,76px);max-width:44rem}
+.h2 h2{color:var(--ink);max-width:12ch}
+.h2 h2 em{color:var(--acc)}
+.h2 .eyebrow{color:var(--acc)}
+.h2 .sub{color:var(--mute)}
+.h2 .from{color:var(--mute);border-top-color:var(--line)}
+.h2 .from b{color:var(--ink)}
+.h2 .btn.pri{background:var(--dark);color:#faf7f2}
+.h2 .btn.pri:hover{background:var(--acc-hi)}
+.h2 .btn.gh{color:var(--ink);border-color:var(--line)}
+.h2 .btn.gh:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.h2 .pic{position:relative;background:url(img/harbour-island-oak-kitchen.jpg) center/cover no-repeat}
+/* stacked on a phone the picture must not push the quote button off the screen */
+@media(max-width:860px){.h2{grid-template-columns:1fr;min-height:auto}
+  .h2 .pic{order:-1;min-height:33svh}.h2 .pane{padding:30px 0 36px}}
+
+/* ---------- 03 type-first on cream, swatch strip ---------- */
+.h3{background:var(--bg);color:var(--ink);align-items:center;min-height:min(86svh,760px)}
+.h3 .wrap{padding-block:clamp(44px,7vw,84px)}
+.h3 h2{color:var(--ink);font-size:clamp(46px,9vw,124px);max-width:13ch}
+.h3 h2 em{color:var(--acc)}
+.h3 .eyebrow{color:var(--acc)}
+.h3 .sub{color:var(--mute);max-width:54ch}
+.h3 .btn.pri{background:var(--dark);color:#faf7f2}
+.h3 .btn.pri:hover{background:var(--acc-hi)}
+.h3 .btn.gh{color:var(--ink);border-color:var(--line)}
+.h3 .btn.gh:hover{background:var(--ink);color:var(--bg)}
+.h3 .strip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.h3 .strip i{display:block;aspect-ratio:1;background-size:cover;background-position:center;border-radius:var(--r)}
+.h3 .strip i:nth-child(n+4){display:none}
+@media(min-width:720px){.h3 .strip i:nth-child(n+4){display:block}}
+
+/* ---------- 04 photo + solid espresso block ---------- */
+.h4{align-items:flex-end;min-height:min(88svh,800px)}
+.h4 .shot{background-image:url(img/classic-gray-kitchen.jpg)}
+.h4::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(14,10,7,.26)}
+.h4 .wrap{padding-block:0}
+.h4 .card{background:var(--dark);padding:clamp(30px,4.2vw,56px);max-width:40rem;
+  border-top:2px solid var(--acc-lt);margin-bottom:clamp(0px,4vw,54px)}
+.h4 .card h2{font-size:clamp(38px,5.4vw,72px);max-width:13ch}
+.h4 .sub{margin-bottom:28px}
+
+/* ---------- 05 collage ---------- */
+.h5{background:var(--bg);color:var(--ink);display:grid;grid-template-columns:1fr 1.02fr;min-height:min(86svh,760px)}
+.h5 .pane{display:flex;align-items:center;padding:clamp(34px,5vw,70px) 0}
+.h5 .pane .inner{padding-inline:clamp(20px,4.6vw,76px)}
+.h5 h2{color:var(--ink);max-width:11ch;font-size:clamp(40px,5.6vw,80px)}
+.h5 h2 em{color:var(--acc)}
+.h5 .eyebrow{color:var(--acc)}
+.h5 .sub{color:var(--mute)}
+.h5 .from{color:var(--mute);border-top-color:var(--line)}
+.h5 .from b{color:var(--ink)}
+.h5 .btn.pri{background:var(--dark);color:#faf7f2}
+.h5 .btn.gh{color:var(--ink);border-color:var(--line)}
+.h5 .mos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px 6px 6px 0}
+.h5 .mos i{display:block;background-size:cover;background-position:center}
+.h5 .mos i:first-child{grid-row:1/3}
+@media(max-width:860px){.h5{grid-template-columns:1fr;min-height:auto}
+  .h5 .mos{order:-1;min-height:30svh;padding:0;grid-template-rows:1fr}
+  .h5 .pane{padding:30px 0 36px}
+  .h5 .mos i:first-child{grid-row:1/2}.h5 .mos i:nth-child(3){display:none}}
+
+/* ---------- 06 dark band, swatch circles ---------- */
+.h6{background:var(--dark);align-items:center;min-height:min(80svh,700px)}
+.h6 .wrap{padding-block:clamp(44px,7vw,84px);text-align:center;display:flex;flex-direction:column;align-items:center}
+.h6 h2{font-size:clamp(44px,8vw,110px);max-width:14ch}
+.h6 .sub{margin-inline:auto;text-align:center}
+.h6 .row{justify-content:center}
+.h6 .from{text-align:center}
+.h6 .dots{display:flex;gap:12px;margin-bottom:34px;flex-wrap:wrap;justify-content:center}
+.h6 .dots i{display:block;width:clamp(42px,7vw,62px);aspect-ratio:1;border-radius:50%;background-size:cover;background-position:center;
+  border:1px solid rgba(255,255,255,.22)}
+
+/* ---------- 07 room + a band of real boards down the edge ---------- */
+.h7{align-items:flex-end;min-height:min(86svh,760px)}
+.h7 .shot{background-image:url(img/prairie-oak-624m-kitchen.jpg);right:clamp(64px,13vw,190px)}
+.h7 .tex{position:absolute;inset:0 0 0 auto;width:clamp(64px,13vw,190px);z-index:2;
+  background:url(img/hero.jpg) center/cover;border-left:1px solid rgba(255,255,255,.3)}
+.h7 .tex span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(180deg);
+  writing-mode:vertical-rl;font:400 10px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;
+  color:#fff;text-shadow:0 1px 10px rgba(14,10,7,.9);white-space:nowrap}
+.h7::after{content:"";position:absolute;inset:0 clamp(64px,13vw,190px) 0 0;z-index:1;
+  background:linear-gradient(80deg,rgba(14,10,7,.93) 6%,rgba(14,10,7,.58) 48%,rgba(14,10,7,.1) 92%)}
+.h7 .wrap{padding-block:clamp(44px,7vw,80px);padding-right:clamp(84px,15vw,220px)}
+.h7 h2{max-width:13ch}
+.h7 .cap{right:calc(clamp(64px,13vw,190px) + 14px)}
+@media(max-width:600px){.h7 .shot,.h7::after{right:46px}.h7 .tex{width:46px}
+  .h7 .wrap{padding-right:64px}.h7 .cap{right:60px}}
+
+/* ---------- 08 centred, symmetric ---------- */
+.h8{align-items:center;min-height:min(88svh,800px);text-align:center}
+.h8 .shot{background-image:url(img/frozen-cliff-kitchen.jpg)}
+.h8::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(14,10,7,.62)}
+.h8 .wrap{padding-block:clamp(44px,7vw,84px);display:flex;flex-direction:column;align-items:center}
+.h8 h2{max-width:16ch;font-size:clamp(42px,6.8vw,92px)}
+.h8 .sub{text-align:center;margin-inline:auto}
+.h8 .row{justify-content:center}
+.h8 .from{text-align:center}
+
+/* ---------- 09 magazine cover, cream border ---------- */
+.h9{background:var(--bg);padding:clamp(14px,2.4vw,34px);min-height:min(90svh,820px)}
+.h9 .frame{position:relative;flex:1;display:flex;align-items:flex-end;overflow:hidden;width:100%;
+  outline:1px solid var(--line);outline-offset:clamp(5px,.9vw,11px)}
+.h9 .shot{background-image:url(img/driftwood-02036-kitchen.jpg)}
+.h9 .frame::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(6deg,rgba(14,10,7,.92) 16%,rgba(14,10,7,.46) 58%,rgba(14,10,7,.06) 92%)}
+.h9 .wrap{padding-block:clamp(34px,5vw,64px)}
+.h9 .side{position:absolute;right:0;top:0;bottom:0;width:clamp(26px,3vw,40px);z-index:3;
+  display:flex;align-items:center;justify-content:center}
+.h9 .side span{writing-mode:vertical-rl;font:400 10px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;
+  color:rgba(255,255,255,.82);text-shadow:0 1px 10px rgba(14,10,7,.8)}
+.h9 h2{max-width:13ch}
+@media(max-width:700px){.h9 .side{display:none}}
+
+/* ---------- 10 slow crossfade ---------- */
+.h10{align-items:flex-end;min-height:min(86svh,760px)}
+.h10 .fade{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;opacity:0;
+  animation:xf 21s infinite var(--ease)}
+.h10 .fade:nth-child(1){background-image:url(img/mallard-oak-kitchen.jpg);animation-delay:0s}
+.h10 .fade:nth-child(2){background-image:url(img/harbour-island-oak-kitchen.jpg);animation-delay:7s}
+.h10 .fade:nth-child(3){background-image:url(img/classic-gray-kitchen.jpg);animation-delay:14s}
+@keyframes xf{0%{opacity:0}5%{opacity:1}28%{opacity:1}36%{opacity:0}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.h10 .fade{animation:none}.h10 .fade:nth-child(1){opacity:1}}
+.h10::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(8deg,rgba(14,10,7,.93) 14%,rgba(14,10,7,.55) 54%,rgba(14,10,7,.1) 92%)}
+.h10 .wrap{padding-block:clamp(44px,7vw,80px)}
+
+@media(max-width:600px){
+  .h .btn{flex:1 1 100%}
+  .h,.h2,.h3,.h5{min-height:min(84svh,700px)}
+}
+</style></head><body>
+
+<div class="wrap intro">
+  <span class="eyebrow">Grainline Flooring</span>
+  <h1>Ten ways to open the site. <em>Pick one.</em></h1>
+  <p>Each block below is a real opening screen, at your own screen&rsquo;s size &mdash; scroll through and tell me the number you like. Nothing here is live on the site yet. The words are the same in all ten on purpose, so you are judging the look, not the writing. Rooms shown are sample rooms with your floors laid into them, which is what the small grey caption on each says.</p>
+</div>
+
+<!-- 01 -->
+<section class="opt">
+<div class="lab"><b>01</b><strong>Room, bottom left</strong><span>Closest to what you have now, but a real room instead of the flat wood. Words sit low where the picture is darkest.</span></div>
+<div class="demo"><section class="h h1">
+  <div class="shot"></div>
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Waterproof vinyl plank, stone-look tile, laminate and hybrid floors. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div>
+  <p class="cap">Mallard Oak, shown in a sample room</p>
+</section></div>
+</section>
+
+<!-- 02 -->
+<section class="opt">
+<div class="lab"><b>02</b><strong>Split down the middle</strong><span>Words on the cream, picture beside them. Nothing sits on top of the photo, so both read cleanly. On a phone the picture goes above the words.</span></div>
+<div class="demo"><section class="h h2">
+  <div class="pane"><div class="inner">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Waterproof vinyl plank, stone-look tile, laminate and hybrid floors. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div></div>
+  <div class="pic"><p class="cap">Harbour Island Oak, sample room</p></div>
+</section></div>
+</section>
+
+<!-- 03 -->
+<section class="opt">
+<div class="lab"><b>03</b><strong>No photo at all</strong><span>Big type on the cream, with a row of your actual floors underneath. Loads instantly and looks expensive. The quietest of the ten.</span></div>
+<div class="demo"><section class="h h3">
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Waterproof vinyl plank, stone-look tile, laminate and hybrid floors, from COREtec, Shaw and Parkay. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <div class="strip">
+      <i style="background-image:url(img/bayview-pine-swatch.jpg)"></i>
+      <i style="background-image:url(img/mallard-oak-swatch.jpg)"></i>
+      <i style="background-image:url(img/classic-gray-swatch.jpg)"></i>
+      <i style="background-image:url(img/harbour-island-oak-swatch.jpg)"></i>
+      <i style="background-image:url(img/driftwood-02036-swatch.jpg)"></i>
+    </div>
+    <p class="cap ink" style="position:static;text-align:left;margin-top:14px">Five of the twenty-three floors on the site</p>
+  </div>
+</section></div>
+</section>
+
+<!-- 04 -->
+<section class="opt">
+<div class="lab"><b>04</b><strong>Dark block over the photo</strong><span>The picture stays bright and undimmed; the words sit in a solid espresso block with a copper line on top. The boldest of the ten.</span></div>
+<div class="demo"><section class="h h4">
+  <div class="shot"></div>
+  <div class="wrap"><div class="card">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">We supply the floor &mdash; and we can lay it for you. Free in-home measure, one price for the lot.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+  </div></div>
+  <p class="cap">Classic Gray, sample room</p>
+</section></div>
+</section>
+
+<!-- 05 -->
+<section class="opt">
+<div class="lab"><b>05</b><strong>Three pictures at once</strong><span>Words on the left, a small mosaic of three rooms on the right. Shows range straight away &mdash; you do more than one kind of floor.</span></div>
+<div class="demo"><section class="h h5">
+  <div class="pane"><div class="inner">
+    <span class="eyebrow">Upstate South Carolina</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Vinyl plank, stone-look tile, laminate and hybrid. Greenville, Spartanburg, Greer, Simpsonville and 50 miles around.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div></div>
+  <div class="mos">
+    <i style="background-image:url(img/mallard-oak-kitchen.jpg)"></i>
+    <i style="background-image:url(img/bayview-pine-floor.jpg)"></i>
+    <i style="background-image:url(img/classic-gray-kitchen.jpg)"></i>
+  </div>
+  <p class="cap">Sample rooms, your floors</p>
+</section></div>
+</section>
+
+<!-- 06 -->
+<section class="opt">
+<div class="lab"><b>06</b><strong>Dark, centred, floor dots</strong><span>No big photo &mdash; just espresso, big copper type and six round floor samples. Dramatic, and the fastest to load of all ten.</span></div>
+<div class="demo"><section class="h h6">
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">We supply the floor &mdash; and we can lay it for you. Free in-home measure across Upstate South Carolina.</p>
+    <div class="dots">
+      <i style="background-image:url(img/bayview-pine-swatch.jpg)"></i>
+      <i style="background-image:url(img/mallard-oak-swatch.jpg)"></i>
+      <i style="background-image:url(img/classic-gray-swatch.jpg)"></i>
+      <i style="background-image:url(img/harbour-island-oak-swatch.jpg)"></i>
+      <i style="background-image:url(img/frozen-cliff-swatch.jpg)"></i>
+      <i style="background-image:url(img/driftwood-02036-swatch.jpg)"></i>
+    </div>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; 23 floors on display</p>
+  </div>
+</section></div>
+</section>
+
+<!-- 07 -->
+<section class="opt">
+<div class="lab"><b>07</b><strong>Boards beside the room</strong><span>The finished room, with a band of the real close-up boards standing down the right edge. Says &ldquo;we sell the material and we fit it&rdquo; in one picture.</span></div>
+<div class="demo"><section class="h h7">
+  <div class="shot"></div><div class="tex"><span>The boards themselves</span></div>
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">The floor and the fitting from one place, with one price for the whole job.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div>
+  <p class="cap">Prairie Oak 624M, sample room</p>
+</section></div>
+</section>
+
+<!-- 08 -->
+<section class="opt">
+<div class="lab"><b>08</b><strong>Centred over the room</strong><span>Everything down the middle, photo evenly darkened behind. The most ordinary of the ten &mdash; and the one most flooring firms use, which is a point in its favour.</span></div>
+<div class="demo"><section class="h h8">
+  <div class="shot"></div>
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Waterproof vinyl plank, stone-look tile, laminate and hybrid floors. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div>
+  <p class="cap">Frozen Cliff, sample room</p>
+</section></div>
+</section>
+
+<!-- 09 -->
+<section class="opt">
+<div class="lab"><b>09</b><strong>Framed, like a cover</strong><span>A cream border around the whole picture, with the service area set sideways down the edge. Quietly expensive-looking; the frame is what does it.</span></div>
+<div class="demo"><section class="h h9">
+  <div class="frame">
+    <div class="shot"></div>
+    <div class="side"><span>Upstate South Carolina &mdash; 50 miles around</span></div>
+    <div class="wrap">
+      <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville</span>
+      <h2>Flooring <em>supplied and installed</em></h2>
+      <p class="sub">We supply the floor &mdash; and we can lay it for you. Free in-home measure, one price for the lot.</p>
+      <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    </div>
+    <p class="cap">Driftwood, sample room</p>
+  </div>
+</section></div>
+</section>
+
+<!-- 10 -->
+<section class="opt">
+<div class="lab"><b>10</b><strong>Rooms that change</strong><span>Same as 01, but the room slowly fades between three different floors. Shows the range without anyone scrolling. Holds still for anyone who has motion turned off.</span></div>
+<div class="demo"><section class="h h10">
+  <div class="fade"></div><div class="fade"></div><div class="fade"></div>
+  <div class="wrap">
+    <span class="eyebrow">Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
+    <h2>Flooring <em>supplied and installed</em></h2>
+    <p class="sub">Waterproof vinyl plank, stone-look tile, laminate and hybrid floors. We supply the floor &mdash; and we can lay it for you.</p>
+    <div class="row"><a class="btn pri" href="#">See the floors</a><a class="btn gh" href="#">Get a quote</a></div>
+    <p class="from"><b>From $1.89 per sq. ft.</b> &middot; free in-home measure</p>
+  </div>
+  <p class="cap">Sample rooms, your floors</p>
+</section></div>
+</section>
+
+<div class="wrap foot">
+  <p><b>Tell me a number and I will put it on the site.</b> You can mix them too &mdash; the picture from one and the layout of another. Nothing here changes the real site until you say so.</p>
+  <p style="margin-top:14px">The rooms are stock photographs with your floors laid into them by the same tool that makes your product pictures. They are not photographs of jobs you have done, and the caption on each says so. When you have photos of your own work, those should replace them.</p>
+</div>
+</body></html>
