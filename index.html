@@ -195,13 +195,24 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,cu
 }
 
 /* ---------- hero ---------- */
-.hero{position:relative;color:#fff;background:#6f543a url(img/hero.jpg) center/cover no-repeat fixed;
-  display:flex;align-items:flex-end;min-height:min(92svh,860px);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;
-  background:linear-gradient(100deg,rgba(14,10,7,.9) 0%,rgba(14,10,7,.66) 46%,rgba(14,10,7,.12) 92%)}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;
-  background:linear-gradient(0deg,rgba(14,10,7,.75),transparent)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(52px,8vw,96px)}
+/* The opening screen is a framed cover: the picture is inset inside a border of the page's own colour,
+   with a hairline just inside it and the service area set sideways down the right edge. The owner chose
+   this from ten on 2026-12-16. The frame is the whole idea - take away the inset or the hairline and it
+   falls back to an ordinary full-bleed banner. The picture is a real room with one of the floors laid into
+   it, so it carries a caption saying so; it is not a job we have done. */
+/* The height is the viewport MINUS the header, not a plain svh fraction: the frame only reads as a frame
+   if its bottom edge is on screen, and the announcement bar plus the topbar come to about 172px. */
+.hero{position:relative;color:#fff;background:var(--bg);padding:clamp(12px,2.1vw,30px);
+  display:flex;min-height:min(calc(100svh - 172px),860px)}
+.hero .frame{position:relative;flex:1;width:100%;display:flex;align-items:flex-end;overflow:hidden;
+  outline:1px solid var(--line);outline-offset:clamp(5px,.9vw,11px)}
+.hero .shot{position:absolute;inset:0;z-index:0;
+  background:#6f543a url(img/driftwood-02036-kitchen.jpg) center/cover no-repeat fixed}
+.hero .frame::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(6deg,rgba(14,10,7,.94) 15%,rgba(14,10,7,.52) 58%,rgba(14,10,7,.08) 93%)}
+.hero .shotcap{position:absolute;right:clamp(40px,5vw,62px);bottom:11px;z-index:3;margin:0;
+  font:300 10px Jost,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.58)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(28px,4.2vw,56px)}
 .hero .eyebrow{color:var(--acc-lt)}
 .hero h1{font-size:clamp(46px,8.2vw,112px);font-weight:300;line-height:.98;max-width:15ch;letter-spacing:-.02em}
 .hero h1 em{font-style:italic;color:var(--acc-lt)}
@@ -216,16 +227,27 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,cu
 .hero .from b{color:#fff;font-weight:400}
 .hero .promises{margin-top:9px;padding-top:0;border-top:0;color:#a89c8e;font-size:12px}
 /* vertical hairline + label down the right edge */
-.hero .edge{position:absolute;right:max(5vw,20px);top:0;bottom:0;display:flex;flex-direction:column;
-  align-items:center;gap:20px;z-index:1;pointer-events:none}
-.hero .edge span{writing-mode:vertical-rl;font:300 10.5px Jost,sans-serif;letter-spacing:.34em;
-  text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:auto}
+.hero .edge{position:absolute;right:clamp(13px,1.7vw,24px);top:0;bottom:0;display:flex;flex-direction:column;
+  align-items:center;gap:20px;z-index:3;pointer-events:none}
+.hero .edge span{writing-mode:vertical-rl;font:400 10.5px Jost,sans-serif;letter-spacing:.34em;
+  text-transform:uppercase;color:rgba(255,255,255,.78);margin-top:auto;text-shadow:0 1px 10px rgba(14,10,7,.8)}
 .hero .edge i{display:block;width:1px;flex:0 0 clamp(60px,12vh,130px);background:linear-gradient(0deg,rgba(255,255,255,.5),transparent)}
-@media(max-width:860px){.hero .edge{display:none}}
-@media(max-width:900px){.hero{background-attachment:scroll}}
+/* The dock is fixed over the bottom ~56px wherever it shows, so the hero reserves that much below the
+   frame - otherwise the frame's bottom edge and the sample-room caption sit under the Text us / Call bar. */
+@media(max-width:860px){.hero .edge{display:none}.hero .shotcap{right:13px}.hero{padding-bottom:64px}}
+@media(max-width:900px){.hero .shot{background-attachment:scroll}}
 @media(max-width:600px){
-  .hero{min-height:min(88svh,720px)}
-  .hero::before{background:linear-gradient(0deg,rgba(14,10,7,.92) 12%,rgba(14,10,7,.5) 100%)}
+  /* On a phone the dock sits over the bottom ~60px, so the frame has to clear that as well as the header,
+     or its bottom edge and the sample-room caption end up underneath the Text us / Call bar. */
+  .hero{min-height:min(calc(100svh - 200px),640px);padding:9px 9px 64px}
+  .hero .wrap{padding:20px 0 30px}
+  .hero .frame{outline-offset:4px}
+  .hero .frame::after{background:linear-gradient(0deg,rgba(14,10,7,.93) 12%,rgba(14,10,7,.5) 100%)}
+  /* Everything above the buttons is squeezed rather than cut: on a 375x812 phone the full hero wants
+     about 670px and only ~617 clear the dock, so the gaps give up the difference, not the words. */
+  .hero p.sub{margin:16px 0 20px;line-height:1.62}
+  .hero .from{margin-top:20px;padding-top:14px}
+  .hero .promises{margin-top:6px}
   .hero .btn{flex:1 1 100%}
 }
 
@@ -681,6 +703,8 @@ body.lock .dock{display:none}
 </div></header>
 
 <section class="hero" id="top">
+ <div class="frame">
+  <div class="shot" aria-hidden="true"></div>
   <div class="edge" aria-hidden="true"><i></i><span>Upstate South Carolina</span><i></i></div>
   <div class="wrap">
     <span class="eyebrow" data-rv>Greer &middot; Greenville &middot; Spartanburg &middot; Simpsonville &middot; Inman</span>
@@ -690,6 +714,8 @@ body.lock .dock{display:none}
     <p class="from" data-rv data-d="4"><b>From $1.89 per sq. ft.</b> &middot; we measure your rooms and quote the whole job</p>
     <p class="from promises" data-rv data-d="4">Free in-home measure &middot; Supply only or supply and fit &middot; Serving 50 miles around Upstate SC</p>
   </div>
+  <p class="shotcap">Driftwood 02036, shown in a sample room</p>
+ </div>
 </section>
 
 <div class="marq" aria-label="Brands we carry">
